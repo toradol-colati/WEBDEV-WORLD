@@ -1,3 +1,6 @@
+---
+evergreen: true
+---
 the same as [[speed-up the website]]
 
 1️⃣ Database indexing → stop scanning the whole table, jump straight to the rows you need  
@@ -21,3 +24,6 @@ Master these and your app goes from sluggish to snappy.
 
 > [!warning] Da verificare (nota aggiunta da AI)
 > "compress Json" ha senso come compressione HTTP (gzip/brotli) o come payload più piccoli: da specificare.
+
+%% Sezione aggiunta da AI: video del 2026-12-18 %%
+- Fonte delle 5 tecniche numerate: [[speed-up the website#Le 5 tecniche numerate in cima: la fonte (video @peterstewiestartup)]]

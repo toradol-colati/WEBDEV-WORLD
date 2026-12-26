@@ -1,0 +1,1 @@
+Big mistake, treating Claude like a chatbot. The real gains come when your repo teaches it your playbooks, rules, and guardrails automatically.

@@ -1,0 +1,1 @@
+What if AI helped you go from idea to hardware? Flux is the first AI hardware engineer, built from the ground up around AI. Tell it what you're building, and it helps you go from idea to a working board, picking parts, routing traces, and catching issues before you order. Try Flux for free today.

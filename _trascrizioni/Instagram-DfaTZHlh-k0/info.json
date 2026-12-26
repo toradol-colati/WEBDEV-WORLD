@@ -1,0 +1,12 @@
+{
+  "title": "Video by piperbailey991",
+  "description": "Shipped my app at 1 a.m., woke up to a clone of it on the store at half my price 😭\n\nIndie hackers who ship fast: this is how to stop someone copying your app with AI.\n\nTheir agent didn’t hack anything. It just read my build. I’d told Claude to skip the clean-up, so every file went out readable.\n\nWhat I run now before each release:\n1. npx bla-agents harden . in the project root\n2. Rebuild, then check the app behaves exactly as before\n3. Ship the hardened build, never the raw one\n\nBLA (Blind LLM Agents) seeds decoys into the build, drains the copier’s analysis budget and sends it down dead ends. It costs nothing (MIT), and the repo is qybaihe/bla on GitHub. Their own red-team table shows the reverse-engineering agent failing on 12 file types.\n\nHonest part: their notes say tools like Ghidra and Frida haven’t been tested yet, so it’s a speed bump for AI copiers, not a vault.\n\nType SHIELD below and I’ll send you the exact steps I follow.\n\nHas anyone cloned something you built? 👇\n\n#indiehackers #buildinpublic #shipfast #claudeai #distilbook",
+  "uploader": "Piper Bailey",
+  "uploader_id": "35531466076",
+  "webpage_url": "https://www.instagram.com/reel/DfaTZHlh-k0/",
+  "upload_date": "20261106",
+  "duration": 66.221,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DfaTZHlh-k0/"
+}

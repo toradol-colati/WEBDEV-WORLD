@@ -1,4 +1,5 @@
 ---
+evergreen: true
 autore: ai
 stato: non-verificato
 creato: 2026-10-16

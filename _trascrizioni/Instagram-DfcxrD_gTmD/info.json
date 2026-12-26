@@ -1,0 +1,12 @@
+{
+  "title": "Video by dariofontanel.ai",
+  "description": "Commenta con \"codice\" per il link alla repo\n\nElephant-Goldfish Model (EGM) è il plugin open source di Google che ti permette di far progettare e revisionare il lavoro agli agenti prima che venga scritta una sola riga di codice.\n\nIl metodo usa due ruoli. L'Elephant è l'agente che conosce tutto il progetto: con lui scrivi la specifica del lavoro, senza sviluppare il codice. I Goldfish sono agenti senza memoria della conversazione: rileggono la specifica da zero e cercano assunzioni nascoste, lacune e punti ciechi.\n\nFunziona perché individuare i propri errori è quasi impossibile, mentre un modello con il contesto pulito guarda il lavoro di un altro in modo imparziale. I problemi emergono prima dell'implementazione e il codice si scrive solo quando hai approvato la specifica.\n\nSi installa in Claude Code come plugin e funziona anche con Codex e Cursor. È nato come strumento interno: secondo Google lo usano migliaia di suoi ingegneri.\n\n#claudecode #ai #google #opensource #agenticcoding",
+  "uploader": "Dario Fontanel",
+  "uploader_id": "78307048305",
+  "webpage_url": "https://www.instagram.com/reel/DfcxrD_gTmD/",
+  "upload_date": "20261111",
+  "duration": 52.799,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DfcxrD_gTmD/"
+}

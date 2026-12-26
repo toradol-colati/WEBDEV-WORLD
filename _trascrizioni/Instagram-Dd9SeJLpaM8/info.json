@@ -1,0 +1,12 @@
+{
+  "title": "Video by pycodeai",
+  "description": "Your Python app might be loading code it never uses. 👀\n\nEvery import has a cost.\n\nIf you’re importing heavy libraries like pandas, torch, or requests, Python traditionally loads them when the module starts - even if that code never gets used.\n\nLazy imports change that.\n\nThe library only gets loaded when your code actually needs it.\n\nThat can make a real difference in large applications where startup time matters.\n\nSmall syntax change. Potentially much faster startup.\n\nSave this for later and follow @pycodeai for more Python and programming tips.\n\n#python #pythonprogramming #programming #coding #computerscience",
+  "uploader": "PYCodeAI • Tech | Programmer",
+  "uploader_id": "71807445073",
+  "webpage_url": "https://www.instagram.com/reel/Dd9SeJLpaM8/",
+  "upload_date": "20261005",
+  "duration": 44.0,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/Dd9SeJLpaM8/"
+}

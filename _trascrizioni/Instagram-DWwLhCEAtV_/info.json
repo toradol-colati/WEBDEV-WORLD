@@ -1,0 +1,12 @@
+{
+  "title": "Video by peterstewiestartup",
+  "description": "You just vibe coded an app in 2 hours… but can it survive the internet? 👀\n\nSpeed is easy with AI. Security is what most people forget.\n\nHere are the 5 prompts you should always run before shipping:\n\nAdd rate limiting to all endpoints (max 5 attempts on auth routes per 15 minutes)\nScan the entire codebase for hardcoded API keys, tokens, or passwords\nMove all sensitive data to environment variables and ensure nothing is exposed in frontend or Git\nSanitize all user inputs and reject oversized or malformed payloads\nRun a full security audit and report any remaining vulnerabilities\n\nIf you're building with AI, this is not optional.\n\n💾 Save this before your next launch\n👉 Follow for more\n\n#ai #vibecoding #buildinpublic #webdev #cybersecurity",
+  "uploader": "PeterStewieStartup",
+  "uploader_id": "80606208795",
+  "webpage_url": "https://www.instagram.com/reel/DWwLhCEAtV_/",
+  "upload_date": "20260405",
+  "duration": 84.096,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DWwLhCEAtV_/"
+}

@@ -1,0 +1,1 @@
+2026-12-20 ripasso: niente da aggiungere, cheat sheet già trascritto per intero in 20 Web development/Git e CI-CD.md

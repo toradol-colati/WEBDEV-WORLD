@@ -1,0 +1,1 @@
+ripasso 2026-12-20: aggiunto il codice d'esempio orders-page.ts in fondo a 20 Web development/AI crap to avoid.md

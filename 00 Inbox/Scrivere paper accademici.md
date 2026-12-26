@@ -1,0 +1,97 @@
+---
+fonte: instagram
+url: https://www.instagram.com/p/Df3u8VhxcD3/
+creator: "@askpstudyinaustralia"
+data-video: 2026-11-17
+tags: [video, ricerca, scrittura]
+evergreen: false
+autore: ai
+stato: non-verificato
+---
+# Scrivere paper accademici
+
+Tre post su come si scrive un paper: la struttura di un buon abstract, come organizzare una literature review e quali tipi di paper si possono pubblicare senza raccogliere dati nuovi. In Inbox perché il vault non ha ancora un'area per ricerca e scrittura accademica.
+
+## Come scrivere un abstract (post @askpstudyinaustralia)
+Un buon abstract contiene, in quest'ordine:
+- **Importance**: perché lo studio conta
+- **Research gap**: cosa manca nella letteratura esistente
+- **Objective**: obiettivo dello studio
+- **Methodology**: metodo usato
+- **Key findings**: risultati principali
+- **Implications**: conseguenze dello studio
+
+Esempio nel post: l'abstract di un paper di Åsta Haukås (University of Bergen) su insegnanti di tedesco in pensione in Norvegia, con ogni frase evidenziata secondo la parte a cui appartiene.
+
+> [!quote]- Testo del post
+> How to write Abstract (@science.with.ali). Sezioni evidenziate a fianco dell'abstract: Importance · Research Gap · Objective · Methodology · Key Findings · Implications. Abstract dell'esempio: "While many language teachers leave the profession early, others thrive and teach until retirement. Understanding how these teachers maintain their passion can help identify the support needed for their personal and professional growth. However, research on the factors behind their sustained happiness in the teaching profession is limited. The main objective of this qualitative study was to explore the beliefs and career stories of three recently retired German language teachers in Norway, recognized for their long-term motivation and effective teaching over several decades. Data were generated from in-depth semistructured interviews and analyzed through the lens of self-determination theory. The analysis revealed that the teachers shared several key characteristics. […] The findings suggest that teachers should be aware of their basic psychological needs and reflect on how they can be fulfilled. Furthermore, school administrators should foster trust in teachers as autonomous professionals and actively support their competency development and relationships with students and colleagues."
+>
+> Didascalia: "AN EXAMPLE OF A GOOD ABSTRACT: -Importance of the study -Gap in the existing literature -Objective of the study -Method used to conduct the study -Key findings of the study -Implications of the study"
+
+## Struttura di una literature review (post @muhammadmuneeb_phd)
+[Post del 2026-11-19](https://www.instagram.com/p/Df7ZmlPt_bE/). Una buona literature review non riassume i paper uno per uno: collega i risultati, li organizza per temi e mostra cosa manca.
+1. **Introduction**: presenta l'argomento, perché è rilevante e perché l'hai scelto; indica tendenze e temi nelle domande di ricerca, nei metodi e nei risultati.
+2. **Theme I**: breve panoramica del tema (differenze, punti in comune, sfumature), poi sotto-temi che raggruppano gli studi (per ciascuno: domanda di ricerca, metodi, partecipanti, risultati rilevanti). I risultati che toccano più temi si possono ripetere, ma senza riscrivere i dettagli.
+3. **Theme II** e successivi, con la stessa struttura.
+4. **Succeeding themes**: collegare i diversi filoni.
+5. **Conclusion**: contributo complessivo della letteratura, punti di forza, debolezze, cosa manca e può essere usato da studi futuri, prossimi passi della ricerca.
+
+> [!quote]- Testo del post
+> How to Write a Literature Review? A Complete Guide. I. Introduction: describes the topic as a whole, its relevance to the field, and your personal reason why you selected the topic; the introduction should identify trends and themes in research questions, methodology and process, and findings. This part of the introduction should give an overview of the literature being investigated on. II. Theme I: brief overview of the theme characteristics (differences, commonalities and nuances); sub-theme – brief but well-grouped findings relevant to the theme (Study 1…6: research question, methods, participants, relevant findings); related findings that fit Theme I. The studies may be repeated, provided that there are multiple findings that fit more than a single theme. There is no need to rewrite methods as well as the participants in detail, but just enough to have the reader reminded about the study. III. Theme II. IV. Succeeding Themes. V. Conclusion: the overall contribution of the literature investigated to the field; what are the strengths found?; what are the weaknesses discovered?; what might be potentially missing? Can this study be used by other future studies?; what are the next steps that can be done for research? These next steps should address explicitly how the gaps and weaknesses will be corrected.
+>
+> Didascalia: "How do you structure a literature review effectively? A strong literature review is not just about summarising papers. It's about connecting findings, organising themes, and identifying research gaps. Here's a simple structure to follow: 1. Introduction – Establish the topic and its relevance. 2. Themes – Organise existing research into key themes. 3. Sub-themes – Group related studies and findings. 4. Succeeding Themes – Connect different strands of literature. 5. Conclusion – Highlight contributions, limitations, research gaps, and future directions. Remember: Don't just report what researchers found. Show how their findings connect. Save this for your next research project!"
+
+## 6 paper da pubblicare senza raccogliere dati nuovi (post @profdavidstuckler)
+[Post del 2026-11-17](https://www.instagram.com/p/Df1gz5Bo3cm/). Per il primo paper conviene evitare di raccogliere dati nuovi: mesi di lavoro e il rischio di un dataset inutile. Meglio un primo risultato veloce.
+1. **Systematic review**: ricerca riproducibile nei grandi database, screening di tutti gli studi su una domanda, sintesi. In cima alla piramide delle evidenze; ti rende esperto in fretta. È da qui che il creator fa partire i suoi dottorandi.
+2. **Scoping review**: come una literature review, ma con parole chiave, strategia di ricerca e criteri di inclusione/esclusione definiti e documentati, così chiunque può ripeterla.
+3. **Secondary data analysis**: prendi un dataset già raccolto e validato (survey, dati amministrativi) e fagli una domanda nuova; collegalo a dati di policy, economici o geografici.
+4. **Content analysis**: codifica testi che esistono già (documenti di policy, articoli, trascrizioni, dibattiti parlamentari, social media) con un framework di codifica chiaro.
+5. **Natural experiment**: usa un cambio di policy o uno shock reale che ha colpito un gruppo e non un altro; confronta prima/dopo o trattati/non trattati.
+6. **Commentary**: pezzo breve che risponde a un paper appena uscito: estende l'interpretazione, contesta la conclusione o propone un'ipotesi nuova. Serve a "piantare la bandiera" su un'idea prima del paper empirico completo.
+- Le due scelte preferite dal creator per un primo paper: systematic review e natural experiment.
+
+> [!quote]- Testo del post
+> 6 Papers You Can Publish Without Collecting Any Data. Number 1 is where I start my PhD students. Paper 1 – Systematic Review: You search the big databases with a reproducible strategy, screen every study on one question and synthesise what they found. You become the expert on your topic, fast. Where I start my own PhD students. Top of the evidence pyramid. Paper 2 – Scoping Review: Like a lit review, with one key difference: define your keywords, set a search strategy, apply clear inclusion and exclusion rules, and document every step so anyone could repeat it. Structure means no guesswork about which papers to include. Paper 3 – Secondary Data Analysis: Take a survey or administrative dataset that's already been collected and validated, and ask it a new question. Link it to policy data, economic indicators or geography to test what others couldn't. No months spent collecting. Your energy goes into a clever question. Paper 4 – Content Analysis: Code text that already exists: policy documents, media coverage, transcripts, parliamentary debates, social media. You need a clear coding framework and careful interpretation. Often much faster and lower risk than running a new survey. Paper 5 – Natural Experiment: Use a real-world policy change or shock as your experiment. Compare places or groups before and after, or treated versus not. You get near-experimental evidence without running an experiment. One of my two top picks for a first paper. Paper 6 – Commentary: A short piece responding to a recently published paper: extend the interpretation, challenge the conclusion or propose a new hypothesis. Early in my career I used these to plant ideas first. Plant your flag, then follow up with the full empirical paper. Want My Free Training On How To Publish In High-Impact Journals Fast? Comment TRAINING and I'll send it through.
+>
+> Didascalia: "⚠️ Your first paper doesn't need new data. "What should my first paper be?" is one of the most common questions I get. My answer: avoid collecting brand new data unless you absolutely have to. You can spend months collecting and end up with a dataset that's dead on arrival. Your first paper has one job: get points on the board. Early success builds confidence, and confidence builds momentum. So go for the low-hanging fruit. Here are 6 papers you can publish without collecting any new data. […] If I had to pick, systematic reviews and natural experiments are my top two for a first paper. Pick one and get that first win."
+
+## Collegamenti
+- [[10 important finance papers]], [[8 paper che hanno costruito l'AI moderna]]: liste di paper da leggere
+
+## Da verificare
+- L'ultima slide di @profdavidstuckler pubblicizza un corso a pagamento ("FastTrack"): il contenuto utile sono solo i 6 tipi di paper.
+
+%% Sezione aggiunta da AI: video del 2026-12-17 %%
+### Dove trovare dataset pubblici gratis (post @theinitiatecollective)
+Utile per il "Secondary data analysis" qui sopra: 7 fonti di dati già raccolti e validati.
+- **NOAA**: oceani, ecosistemi marini, precipitazioni, meteo, livello del mare; serie storiche lunghe.
+- **Our World in Data**: salute, istruzione, povertà, clima, energia, popolazione, tecnologia; filtri per paese e periodo, download CSV. Citato da riviste, ONU e OMS.
+- **Government of Canada Open Data Portal**: demografia, casa, istruzione, trasporti, lavoro, ambiente, salute pubblica (livello municipale, provinciale, nazionale).
+- **NASA Open Data**: migliaia di dataset di scienza, spazio, clima, oceani, atmosfera, satelliti.
+- **Statistics Canada**: censimento, reddito, istruzione, lavoro, immigrazione.
+- **GBIF**: biodiversità, oltre un miliardo di record di specie con la posizione degli avvistamenti.
+- **World Bank Open Data**: statistiche comparabili tra paesi (economia, salute, istruzione, ambiente) su decenni.
+- Ogni slide propone una domanda di ricerca d'esempio (es. "spesa sanitaria vs aspettativa di vita" con Our World in Data).
+- Da verificare: nelle slide non ci sono URL.
+- Post: https://www.instagram.com/p/DfsrsSHEoVl/
+
+> [!quote]- Testo delle slide
+> 1: PUBLIC DATASETS YOU CAN USE FOR YOUR OWN RESEARCH @theinitiatecollective
+> 2: NOAA. • US federal scientific and agency within the Department of Commerce • Focuses on the ocean temperatures, marine ecosystems, precipitation, weather patterns, and sea levels • Historical measurements make it possible to determine long-term trends. Example Research Question: Is there a relationship between ocean temperature and coral bleaching events? Potential Project Ideas: Combine ocean temperature records with publicly documented coral bleaching observations to investigate potential environmental associations. Determine possible political actions or community campaigns to prevent this from continuing
+> 3: OUR WORLD IN DATA. • Contains global health, education, poverty, climate, energy, population, technology information • Thousands of charts, maps, and datasets filtered by country and time period • Download data directly with CSV files • Widely cited by academic journals, UN, and WHO. Potential Project Ideas: Analyze healthcare spending and life expectancy across countries. Identify countries that are different from the overall trend and investigate possible explanations. If a drastic problem is revealed, determine spendings/political actions necessary. Example Research Question: Is there a relationship between a country's healthcare expenditure and its life expectancy?
+> 4: GOVERNMENT OF CANADA OPEN DATA PORTAL. • Investigate local community issues • Contains Canadian demographics, housing, education, transportation, employment environment, public health • Municipal, provincial, and national datasets. Potential Project Ideas: Look at climate-related hazard data along with community demographic information. Identify areas that may face greater challenges during extreme weather. Determine necessary changes in infrastructure, disaster management resources, or safety protocols. Example Research Question: Are certain Canadian communities more vulnerable to extreme weather events?
+> 5: NASA OPEN DATA. • Thousands of science, space, and aeronautics datasets managed by the agency • Learn about astronomy, planetary science, climate, oceans, atmospheric conditions, and satellite observations. Example Research Question: How has vegetation coverage changed in selected geographical regions over time? Potential Project Ideas: Analyze satellite data and specifically look at vegetation measurements. Investigate changes in vegetation across selected regions and determine. Determine why these changes occur in different global regions
+> 6: STATISTICS CANADA. • Contains official data, surveys, and economic reports for Canada • Info on Census data, population, income, education, employment, immigration and household information • Good for comparing demographic trends and social issues. Potential Project Ideas: Investigate relationships between household income and educational attainment across Canadian regions. If a successful conclusion is drawn, find a way to raise funds for struggling communities. Example Research Question: Is there a relationship between household income and post-secondary education?
+> 7: GBIF. • Suited for biodiversity research • Over a billion records on different plant, animal, fungi, and microorganism species • Determine locations of different organisms observed around the world. Potential Project Ideas: Examine historical observation records to map the spread of a selected invasive species. Research the effect of invasive species on specific areas. Develop a creative way to display information and raise awareness. Example Research Question: How does the geographical distribution of an invasive species change over time?
+> 8: WORLD BANK OPEN DATA. • Browse and compare official, internationally comparable statistics on economics, health, education, environment, and more • Compare countries and examine changes across decades. Example Research Question: How do gender differences in employment vary between countries with different income levels? Potential Project Ideas: Investigate differences in workforce participation and employment across income groups. Create visual datasets to display findings and a method of showcasing the issue
+> 9: FOLLOW @THEINITIATECOLLECTIVE FOR MORE POSTS LIKE THIS!
+>
+> Didascalia: "Looking for quality data for your next research project? 📌 From government databases to open-access archives, there are plenty of free datasets available to help you explore, analyze, and learn. ➡️ Swipe through for some of our favorite public dataset resources!"
+
+%% Sezione aggiunta da AI: ripasso del 2026-12-20 %%
+### Testo completo delle slide (@askpstudyinaustralia)
+Nell'esempio di abstract sopra la parte **Key Findings** era stata tagliata con "[…]". Nella slide (unica) si legge così:
+1. Slide 1, parte evidenziata come Key Findings: "The analysis revealed that the teachers shared several key characteristics. First, they enjoyed a high degree of autonomy related to the choice of subject content and teaching approaches. Second, they perceived themselves as highly competent in the subject and expressed a passion for it. Third, they cherished being with students and managed to establish good relationships with them."
+   - Keywords del paper: basic psychological needs, language teacher, motivation, retired teachers, self-determination theory.
+- Post: https://www.instagram.com/p/Df3u8VhxcD3/

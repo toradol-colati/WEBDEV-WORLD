@@ -1,0 +1,1 @@
+ripasso 2026-12-20: aggiunti modelli Free Endpoint, filtri e passi Self-Hosted (NIM) in 20 Web development/API e MCP/list of APIs.md

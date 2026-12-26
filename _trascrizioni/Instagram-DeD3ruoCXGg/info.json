@@ -1,0 +1,12 @@
+{
+  "title": "Video by quantfinancetogo",
+  "description": "➡️ Quant Finance from scratch Part 13: the efficient frontier\n\nStep 1, three simulated assets with assumed numbers, not forecasts: A, like bonds, earns 4 % a year at 6 % risk (volatility), B, like stocks, 7 % at 18 %, and C, like a riskier stock, 11 % at 25 %. A moves on its own, while B and C have a correlation of 0.5. For real assets these inputs have to be estimated from data.\n\nStep 2, every mix is a dot. The program mixes the three assets in 5,000 random ways (weights from 0 to 100 %, adding up to 100 %) and puts every mix on a map with risk across and expected return up. The risk of a mix depends on how its assets move together, which is why mixing can lower it (Parts 10 and 11).\n\nStep 3, the upper edge. At every level of risk, the mixes on the upper edge of the cloud earn the most. The program sorts the mixes by risk and keeps a mix only if it earns more than every mix with less risk, and 825 of the 5,000 pass. The mix with the lowest risk in this simulation swings 5.7 % (return 4.4 %), a little less than A alone. Asset B alone sits below the edge: at the same 18 % risk the edge earns 9.1 % instead of 7.0 %, so its Sharpe ratio (Part 8, safe rate 3 %) is 0.34 instead of 0.22. Along the edge, more return always costs more risk, and which point fits depends on how much risk someone wants to take.\n\nMore mixes bring the edge closer to the exact frontier, which Markowitz showed in 1956 can be computed directly by quadratic programming.\n\nThe idea goes back to Harry Markowitz, \"Portfolio Selection\" (Journal of Finance, 1952). He shared the 1990 Nobel prize in economics with Merton Miller and William Sharpe, and his part was awarded for having developed the theory of portfolio choice, whose core picture is this curve.\n\nEverything is simulated with a fixed seed, nothing was downloaded, and every number comes from a real run of the code.\n\nThis video is for education only, and nothing in it is financial advice.\n\n#quantfinance #portfoliotheory #efficientfrontier #markowitz #python",
+  "uploader": "QuantFinanceToGo",
+  "uploader_id": "32967638980",
+  "webpage_url": "https://www.instagram.com/reel/DeD3ruoCXGg/",
+  "upload_date": "20261004",
+  "duration": 101.656,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DeD3ruoCXGg/"
+}

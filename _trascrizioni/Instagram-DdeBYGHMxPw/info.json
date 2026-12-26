@@ -1,0 +1,12 @@
+{
+  "title": "Video by goatengineerhq",
+  "description": "Same question. 1,400 times a minute. Every one of them pays the model in full.\n\n$0.03 a call, 2.4 seconds to answer, and \"what's your refund policy\" is being answered from scratch 23 times a second. That's $2,500 an hour on one question.\n\n30 seconds on the whole fix, from one server to many:\n\nPut a cache in front. Exact match, key = the string. Hit rate 12%, because nobody phrases it the same way twice.\n\nMatch by meaning instead. Embed the question, look up the nearest stored one, serve its answer above a similarity threshold. 71% hits, p50 from 2.9 s to 40 ms.\n\nThen you scale to three servers and each one brings its own cache. The same question misses on all three and you pay three times. Back to 31%.\n\nShare one vector index. One server learns it, every server has it. Back to 71%.\n\nA brand-new question lands on all three servers in the same second and all three call the model. That's a stampede. Single-flight: lock on the question, one server calls, the rest wait for its answer.\n\nThe index will go down one day. Fail open, never fail closed. Then promote the replica.\n\n$42 a minute → $12 a minute, and adding servers stops adding cost.\n\nThe line at the bottom is the whole story: climb, cliff, step up when the caches go private, cliff again when they're shared, one spike for the outage, flat. Save this for the day someone says \"just add a cache\".\n\n#aiengineering #llm #semanticcaching #rag #embeddings #vectorsearch #distributedsystems #systemdesign #cachestampede #redis #backenddeveloper #softwareengineering #devops #scalability #genai #python #programming #coding #techinterview #machinelearning",
+  "uploader": "Goat Engineer",
+  "uploader_id": "38577925658",
+  "webpage_url": "https://www.instagram.com/reel/DdeBYGHMxPw/",
+  "upload_date": "20260919",
+  "duration": 30.0,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DdeBYGHMxPw/"
+}

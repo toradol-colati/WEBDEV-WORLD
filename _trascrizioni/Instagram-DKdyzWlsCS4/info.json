@@ -1,0 +1,12 @@
+{
+  "title": "Video by emanuelebrambilla_",
+  "description": "📌 Spoiler per chi vuole cercare in Excel come fosse Google.\n\nVuoi inserire una barra di ricerca personalizzata in Excel?\nCon ActiveX + FILTRO + VAL.NUMERO si può fare.\n\n✅ Ecco come:\n\n1️⃣ Vai su Sviluppo → Inserisci → Blocco testo ActiveX\n2️⃣ Tasto destro sul blocco → LinkedCell → Cella in cui scriveremo il testo da cercare (es. C3)\n3️⃣ Inserisci la formula:\n\n=FILTRO(A2:A100;VAL.NUMERO(RICERCA(C3;A2:A100)))\n\n4️⃣ Vai al blocco di testo in C3 e scrivi quello che vuoi cercare per avere il risultato come fosse una ricerca su Google.\n\n📌 Una barra di ricerca vera dentro Excel. Spettacolo.",
+  "uploader": "Emanuele Brambilla - Spoiler di Excel",
+  "uploader_id": "71596565088",
+  "webpage_url": "https://www.instagram.com/reel/DKdyzWlsCS4/",
+  "upload_date": "20250604",
+  "duration": 54.52,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DKdyzWlsCS4/"
+}

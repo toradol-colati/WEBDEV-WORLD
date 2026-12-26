@@ -1,0 +1,12 @@
+{
+  "title": "Video by quantfinancetogo",
+  "description": "➡️ Quantitative Finance From Scratch, Part 20: Backtesting.\n\nA backtest tests a trading strategy on historical data, as if you had used it back then, to see whether it would have made money and how much risk it took along the way. Portfolio managers, analysts and quant researchers run backtests before real money goes into an idea.\n\nThe key idea: split the past in two. You build the rule on the first part (in sample) and then test it on later data it has never seen (out of sample). The out of sample result is the fairer check.\n\nWhy it matters: if you search the past hard enough, you will find patterns, even in pure noise. Trying rule after rule until one looks good is called data mining, and many of those patterns are just statistical chance.\n\nIn this video we test 498 simple rules (hold after the price rose or fell over 2 to 250 days) on 10 simulated years of a market with no edge at all. The best rule in the first five years makes +11% in sample. On the next five years, data it has never seen, the same rule loses 28% and drops to rank 460 of 498. The ten best rules in sample lose 18.5% on average out of sample.\n\nEven a properly backtested result only describes the past. Markets change, and a pattern that worked for years can stop working.\n\nClassic mistakes: look-ahead bias (using information you could not have known at that time), survivorship bias (testing only companies that still exist today) and leaving out trading costs.\n\nAll numbers come from one simulated run with assumed numbers (seed 20, daily returns with zero average and a 1% daily swing). No real market data, no strategy recommendation.\n\nEducation only, not financial advice.\n\n#quantitativefinance #quant #backtesting #finance #trading",
+  "uploader": "QuantFinanceToGo",
+  "uploader_id": "32967638980",
+  "webpage_url": "https://www.instagram.com/reel/DeWlPe2id2c/",
+  "upload_date": "20261011",
+  "duration": 97.57,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DeWlPe2id2c/"
+}

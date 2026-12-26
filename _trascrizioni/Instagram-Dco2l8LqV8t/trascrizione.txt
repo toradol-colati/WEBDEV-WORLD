@@ -1,0 +1,1 @@
+If you want to organize in ascending order, Alt-A-S-A. If you want to organize in descending order, Alt-A-S-D. If you want to convert to a currency, Ctrl-Shift-4. If you want to convert to a percentage, Ctrl-Shift-5. And if you want to change to proper number formatting, Ctrl-Shift-1. And if you want to know today's date, Ctrl-Semi-Colon.

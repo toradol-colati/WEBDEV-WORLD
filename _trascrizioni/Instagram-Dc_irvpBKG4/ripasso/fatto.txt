@@ -1,0 +1,1 @@
+ripasso 2026-12-20: niente da aggiungere (share localhost (in VS Code).md ha già porta 5173 e URL devtunnels)

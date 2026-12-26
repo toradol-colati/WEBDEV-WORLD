@@ -1,0 +1,12 @@
+{
+  "title": "Video by phineas.ferb.tech",
+  "description": "Comment \"APP\" for the full guide.\nElevate your vibe-coded hackathon project into a production-ready application by implementing these five essential UX and performance upgrades:\n * Skeleton Loaders: Replace generic loading spinners with animated gray placeholder boxes that mimic your UI layout to drastically reduce perceived load times.\n * Aggressive Caching: Cache fetched data locally so returning to pages or reloading doesn't trigger redundant network requests and slow down your app.\n * Optimistic Rendering: Instantly update the UI on user actions (like toggling a button or submitting a form) before the server response confirms it, making the app feel instantaneous.\n * Helpful Tooltips: Attach clean hover tooltips to all icon-only buttons so users aren't left guessing what cryptic symbols actually do.\n * Seamless State Sync: Combine these patterns to eliminate layout shifts, flashing loaders, and sluggish responsiveness, giving your app a truly legitimate finish.",
+  "uploader": "Phineas & ferb",
+  "uploader_id": "38341463548",
+  "webpage_url": "https://www.instagram.com/reel/Dd9cFBzNmOB/",
+  "upload_date": "20261001",
+  "duration": 47.233,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/Dd9cFBzNmOB/"
+}

@@ -1,0 +1,1 @@
+ripasso 2026-12-19: aggiunto il calcolo det(A − λI) a schermo in 90 Finanza e UGT terminal/UGT other study material.md

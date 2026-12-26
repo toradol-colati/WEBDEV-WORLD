@@ -1,0 +1,1 @@
+ripasso 2026-12-19: aggiunti dettagli dalle slide (CS50W, moduli Google ML Crash Course, career path Cisco) in 95 Certificazioni/tech.md

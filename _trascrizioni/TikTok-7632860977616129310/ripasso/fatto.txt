@@ -1,0 +1,1 @@
+ripasso 2026-12-20: aggiunte le query SQL a schermo e lo schema async + workers in 20 Web development/AI crap to avoid.md

@@ -1,0 +1,12 @@
+{
+  "title": "Video by duckstreak",
+  "description": "Claude Code terms, beginner to expert: the Claude Code iceberg, 30 features. How deep do you get?\n\n30 terms in five zones, from CLAUDE.md and /init at the tip to agent teams and the Agent SDK in the abyss. Slash commands are now Commands.\n\nWhich level are you at? Comment the deepest term you actually use. 👇\n\nSave it: the full list ↓\n\nTip\n• CLAUDE.md: read every session\n• /init: writes your CLAUDE.md\n• Plan mode: plans before editing\n• /clear: fresh conversation\n• /compact: summarizes the chat\n• /model: switches the model\n\nShallows\n• /rewind: back to a checkpoint\n• /resume: reopens a past session\n• Skills: instructions loaded on demand\n• MCP: plugs in outside tools\n• Auto mode: a classifier reviews actions\n• Auto memory: Claude’s notes per repo\n\nDeep\n• Hooks: run on lifecycle events\n• Subagents: helpers with their own context\n• Plugins: bundles of skills, hooks and more\n• Rules: instructions per path\n• Output styles: change how it replies\n• Status line: your own bottom bar\n\nDark\n• Worktrees: parallel repo copies\n• Non-interactive mode (-p): for scripts and CI\n• Sandboxing: OS-level isolation\n• PreToolUse hooks: block a tool call\n• Bare mode (—bare): minimal startup for scripts\n• Channels: push events in (research preview)\n\nAbyss\n• Agent teams: sessions with a lead (experimental)\n• Dynamic workflows: subagents at scale\n• Agent SDK: Claude Code as a library\n• Claude in GitHub Actions: @claude in a PR\n• Your own MCP server: your tools for Claude\n• Your own plugin marketplace: share plugins with your team\n\n#claudecode #aicoding #anthropic #codingagents",
+  "uploader": "DuckStreak | Software Engineering",
+  "uploader_id": "16658575003",
+  "webpage_url": "https://www.instagram.com/reel/DfrsB6_tL6L/",
+  "upload_date": "20261113",
+  "duration": 36.066,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DfrsB6_tL6L/"
+}

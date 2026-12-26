@@ -32,3 +32,7 @@ Punto di partenza del vault. Ogni area ha un indice (MOC) che elenca le sue note
 - Gli allegati (screenshot) vanno in `_attachments`.
 - `_backup` contiene lo zip del vault com'era prima della riorganizzazione del 2026-10-16.
 - [[AGENTS]]: regole per gli assistenti AI che lavorano su questo vault.
+
+%% Sezione aggiunta da AI: 2026-12-19 %%
+## Guida generale
+- [[04 Guida generale webdev]]: istruzioni sempre valide e algoritmo decisionale per siti, webapp, app, loghi e video

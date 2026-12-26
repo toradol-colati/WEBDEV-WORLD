@@ -1,0 +1,12 @@
+{
+  "title": "handoff: https://github.com/mattpocock/skills/tree/main/skills/produc...",
+  "description": "handoff: https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff Handoff è una skill per Claude Code che riassume il lavoro di una sessione in un documento, così puoi ripartire da una sessione nuova senza perdere il contesto. Restare sempre nella stessa sessione non è la soluzione. Man mano che si lavora la finestra di contesto si riempie e il modello va incontro alla attention degradation — ogni token utilizzato compete per la sua attenzione e le risposte peggiorano. La skill si usa in due momenti: quando il contesto raggiunge una certa soglia, oppure quando metti in pausa il progetto. Crea un documento con ciò che è stato fatto nella sessione e dove ci si è fermati. La sessione successiva legge quel documento, capisce esattamente da dove ripartire e l'agente continua il lavoro con una finestra di contesto pulita. #claudecode #ai #handoff #contextwindow #agenti",
+  "uploader": "dario.fontanel",
+  "uploader_id": "7374700421485757473",
+  "webpage_url": "https://www.tiktok.com/@dario.fontanel/video/7706789875642649878",
+  "upload_date": "20261111",
+  "duration": 40,
+  "extractor_key": "TikTok",
+  "categoria": "tek",
+  "url_salvato": "https://www.tiktok.com/@dario.fontanel/video/7706789875642649878"
+}

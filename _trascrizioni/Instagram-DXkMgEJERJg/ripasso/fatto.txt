@@ -1,0 +1,1 @@
+ripasso 2026-12-19: niente da aggiungere, schema Clerk e tabella RLS già in 50 Sicurezza/other basic concepts.md

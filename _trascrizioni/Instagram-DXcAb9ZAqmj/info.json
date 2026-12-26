@@ -1,0 +1,12 @@
+{
+  "title": "Video by itstundeanthony",
+  "description": "Here's why: When you dump a video in your public folder, it gets served from a single origin server no matter where your visitor is in the world. Cloudflare Stream, on the other hand, delivers it from servers close to the user and automatically drops the quality if their internet is slow.\n\nLeave a \"yes\" if you'll try this in your app 👇🏽\n\n#programming #code",
+  "uploader": "Tunde Alao",
+  "uploader_id": "216714760",
+  "webpage_url": "https://www.instagram.com/reel/DXcAb9ZAqmj/",
+  "upload_date": "20260422",
+  "duration": 22.546,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DXcAb9ZAqmj/"
+}

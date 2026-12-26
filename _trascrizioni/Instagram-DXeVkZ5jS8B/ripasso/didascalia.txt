@@ -1,0 +1,16 @@
+13K likes, 101 comments - evolving.ai su April 23, 2026: "🤖🎯 Most startup ideas die not because they were bad, but because nobody pressure tested them before the founder spent 6 months building the wrong thing. (Save this post for later❗)
+
+Paul Graham has reviewed thousands of YC applications and can spot within minutes which ones will work and which ones are already in trouble.
+
+He looks at the same five things every single time, and now you can run your own idea through that exact lens using Claude.
+
+These five prompts walk you through the full evaluation from start to finish. You'll pressure test your idea for fatal flaws, validate whether the problem is real or something you invented in your head, and map the invisible competition most founders miss.
+
+Then you'll build a plan to land your first ten customers manually and design an MVP you can actually launch in two weeks.
+
+The whole thing is free and takes less than an hour to run through. If your idea survives all five prompts, you've got something worth building. If it doesn't, you just saved yourself months of wasted work.
+
+What are your thoughts on this? 🤔💬
+—
+
+➡️ If you want to keep up with all the AI news, useful tips, and important developments, join 100k+ subscribers reading our free newsletter". 

@@ -1,0 +1,1 @@
+ripasso 2026-12-20: aggiunto in Claude (strumenti).md il testo del post @ClaudeDevs e lo script di esempio a schermo

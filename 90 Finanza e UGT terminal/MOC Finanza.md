@@ -17,3 +17,7 @@ Fonti dati, repo, idee di progetto e materiale di studio per il terminale UGT.
 - [[UGT useful project ideas]]
 
 Torna a [[01 Home]]
+
+%% Sezione aggiunta da AI %%
+- [[Scorciatoie Excel]]
+- [[Analizzare un'azienda in 10 minuti]]

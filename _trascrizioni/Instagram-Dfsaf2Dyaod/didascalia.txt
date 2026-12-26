@@ -1,0 +1,13 @@
+4,071 likes, 127 comments - data_science_geek_learning su November 13, 2026: "🚨 Worried about the 2,000 lines of code your AI wrote last night and pushed into production?
+
+AI can write code fast. But can it write secure code?
+
+Here are 12 GitHub repositories to help audit code, detect vulnerabilities, scan secrets and secure your AI-powered applications. 🛡️
+
+👇 Repository names, descriptions & links in the comments.
+
+💾 Save this for your next project!
+
+Follow @data_science_geek_learning for more AI & tech resources.
+
+#cybersecurity #AI #github #devsecops #appsec". 

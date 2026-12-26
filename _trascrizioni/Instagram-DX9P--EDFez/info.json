@@ -1,0 +1,12 @@
+{
+  "title": "Video by technerd_stewie",
+  "description": "Comment \"LIST\" to get the full checklist to run before your vibe coded app goes live.\n\nEvery time you push a vibe coded app live, there are things you need to check first.\n\nMost people skip them. Then wonder why things break.\n\nHere's the checklist.\n\nFirst. Privacy policy page. Make sure you actually have one.\n\nSecond. Cookie consent banner. Especially if you're targeting European countries. This is not optional.\n\nThird. Marketing and notifications. If you're collecting emails, users need to opt in. Don't just assume.\n\nFourth. Test every single form and submission on your site. Click through all of them. You'd be surprised how many go live broken.\n\nFifth. SEO basics. If you built a React SPA, search engines might not even be able to read your pages. Check this.\n\nSixth. Contact and support email. Add one. Test it. Make sure it actually works. Users need somewhere to go when they hit a bug.\n\nBonus. Consider adding a bug report option right on your dashboard. Feedback is everything early on.\n\nRun this list before every launch. Every single time.\n\nComment \"LIST\" to get the full checklist to run before your vibe coded app goes live.",
+  "uploader": "Tech Nerd Stewie",
+  "uploader_id": "74914178832",
+  "webpage_url": "https://www.instagram.com/reel/DX9P--EDFez/",
+  "upload_date": "20260505",
+  "duration": 51.176,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DX9P--EDFez/"
+}

@@ -1,0 +1,15 @@
+theanalystagenda su October 8, 2026: "🔗Comment “finance” and I’ll send you the five projects that get finance students hired, plus exactly how to build each one.
+
+📊 Competent finance students finish university with the same three-statement model and the same Apple DCF as everyone else in their cohort. Disgustingly good ones finish with five specific projects, chosen because each one proves a different kind of thinking a recruiter cannot fake their way past.
+
+📈 Depth beats breadth here. A DCF with a variant view your interviewer disagrees with is worth more than four generic ones. A backtested strategy that fails out of sample and explains why is worth more than a clean equal-weight backtest that never got stress tested.
+
+📆 None of these are a weekend job. That is the point.
+
+📚 Send this to whoever is still adding a sixth mega-cap comp to a deck nobody asked for.
+
+⚜️ Know what’s worth owning.
+
+Covered in this video: the five best finance projects for university students, DCF valuation with a genuine variant view, equity research and initiating coverage, comparable company analysis, LBO modelling, and Python backtesting for quant finance. Useful for finance, economics and commerce students building proof of work for investment banking, equity research, asset management, private equity or a quant seat.
+
+#theanalystagenda #financestudent #investmentbanking #equityresearch #hedgefund". 

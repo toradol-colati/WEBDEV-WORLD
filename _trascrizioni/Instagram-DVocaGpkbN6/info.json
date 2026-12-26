@@ -1,0 +1,12 @@
+{
+  "title": "Video by picklerickursion",
+  "description": "Are you still using two-way encryption to store user passwords? 🧠 Stop building treasure chests for hackers. Rick explains the difference between Encryption (The Safe) and Hashing (The Blender), and why you should never actually know your users' passwords.\n\n(Plus, explaining high-level cybersecurity concepts like this is exactly how you can build a massive faceless audience and monetize the tech skills you already have). 🚀\n\nTHE ILLUSION:\nBeginners think encryption is the ultimate security for passwords. But encryption is a two-way street. It is a \"Safe.\" If a hacker breaches your server and finds the decryption key, they can unlock the safe and steal every single password in plain text.\n\nTHE BLENDER:\nPasswords should use one-way Hashing. Hashing is a \"Blender.\" You throw the password in, hit puree, and it becomes a mathematical smoothie that can never be reversed back into an apple. When a user logs in, you just blend their new input and see if the two smoothies match. You get Zero-Knowledge security.\n\nTHE BUNDLE UPGRADE:\nVolume 2 is officially LIVE. If you want the actual scripts to automate your system security and kill the \"Jerry-tax\" on your hardware, grab the Complete Operator Bundle for $10 in the bio.\n\n Volume 1: $5\n\n Volume 2: $9\n\n OPERATOR BUNDLE: $10 (The logical choice).\n\nStop being a consumer and start operating.\n\nFan-made parody. NOT affiliated with Adult Swim or Warner Bros. Discovery.\n\n#cybersecurity #programminglife #techtips #softwareengineering #hashing #codinglife #facelesscreator #picklerickursion",
+  "uploader": "picklerickursion",
+  "uploader_id": "77626270114",
+  "webpage_url": "https://www.instagram.com/reel/DVocaGpkbN6/",
+  "upload_date": "20260308",
+  "duration": 62.6,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DVocaGpkbN6/"
+}

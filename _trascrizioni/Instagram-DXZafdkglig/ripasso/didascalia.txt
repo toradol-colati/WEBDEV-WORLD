@@ -1,0 +1,8 @@
+simplifyinai su April 21, 2026: "Someone just added a live browser to Claude Code so you can click any element and edit it instantly.
+
+It's called Vibeyard. No more describing what you want to change. Click the button, click the text, click any div.. Claude knows exactly what you're pointing at.
+
+100% Open Source.
+
+—
+Link: github. com/elirantutia/vibeyard". 

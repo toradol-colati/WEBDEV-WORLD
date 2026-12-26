@@ -1,0 +1,1 @@
+ripasso 2026-12-19: niente da aggiungere, repo public-api-lists già riportato in 20 Web development/API e MCP/list of APIs.md

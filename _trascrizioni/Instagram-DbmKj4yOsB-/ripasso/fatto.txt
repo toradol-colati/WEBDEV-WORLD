@@ -1,0 +1,1 @@
+ripasso 2026-12-19: aggiunti nome della serie e schema XSS in 50 Sicurezza/other basic concepts.md

@@ -1,0 +1,18 @@
+1,286 likes, 33 comments - quant_grad su October 3, 2026: "Want to break into "quant finance"?Don’t wait until you apply to start building your portfolio.
+
+Build projects that demonstrate your ability to work with **Python, statistics, probability, financial markets, backtesting, portfolio optimization, and quantitative models**.
+
+Your quant portfolio should show more than code — it should show **how you think**.
+
+Start with:
+→ Momentum strategy backtesting 
+→ Monte Carlo risk simulation 
+→ Mean-reversion pairs trading 
+→ Efficient frontier optimization 
+→ Clear GitHub documentation 
+
+The goal isn’t to build the most complicated project. It’s to build something you can **explain, defend, and improve**.
+
+**Save this for your next quant project.**
+
+#QuantFinance #Quant QuantitativeFinance QuantTrading QuantitativeTrading AlgorithmicTrading PythonForFinance FinancialEngineering QuantCareer QuantJobs QuantInternship QuantResearch PortfolioOptimization AlgorithmicTrading Python FinanceCareers TradingStrategy MachineLearningFinance QuantGrad FinanceStudents". 

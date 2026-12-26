@@ -1,0 +1,1 @@
+ripasso: aggiunta sezione in 70 AI per lo sviluppo/Claude skills and plugins.md (Anti-Slop come plugin oxlint, dettagli su SkillSpector, Reticle, Chisel, UI Skills)

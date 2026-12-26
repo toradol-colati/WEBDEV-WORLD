@@ -1,0 +1,1 @@
+ripasso 2026-12-19: resta scartato, i frame nuovi mostrano solo la ricetta (fuori tema)

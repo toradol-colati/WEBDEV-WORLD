@@ -1,0 +1,12 @@
+{
+  "title": "Video by waitwhatdidyoudo",
+  "description": "I asked my AI to fix one typo. It opened a pull request with 214 files. 💀\n\nWhile it was \"in there\" it upgraded React, renamed the database and deleted every comment, license headers included. Ten minutes before a demo.\n\nAI agents don't stop at the task. They improve things nobody asked about. Andrej Karpathy wrote down exactly this: models overcomplicate code, bloat abstractions and change things they don't understand as side effects.\n\nSomeone turned his notes into one CLAUDE.md with four rules. The one that saved me: surgical changes. Don't \"improve\" adjacent code, don't refactor what isn't broken, and every changed line has to trace back to the request. One curl and your agent reads it every session.\n\nMy second attempt: 1 file, 1 line.\n\nFree and open source on GitHub (MIT). Go give it a star.\n\nComment AITOOLS and I'll send you the file + the one-line install.\n\nWhat's the biggest \"small fix\" your AI ever shipped? 👇\n\n#claudecode #codex #vibecoding #opensource #aitools",
+  "uploader": "Wait what did you do?",
+  "uploader_id": "63666235119",
+  "webpage_url": "https://www.instagram.com/reel/DfH96xeqX-9/",
+  "upload_date": "20261030",
+  "duration": 73.966,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DfH96xeqX-9/"
+}

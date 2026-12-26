@@ -1,0 +1,1 @@
+2026-12-20: aggiunti in 20 Web development/API e MCP/list of APIs.md i dati degli screenshot (conteggi, modelli d'esempio, config Groq, rate limit per provider)

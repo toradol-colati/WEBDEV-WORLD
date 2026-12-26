@@ -1,0 +1,12 @@
+18K likes, 12K comments - leadgenman su April 27, 2026: "The .claude folder used to feel like a black box. Now it’s the most powerful part of my setup.
+
+CLAUDEmd is advisory rules,
+hooks are deterministic and always run,
+commands are slash shortcuts,
+skills are reusable workflows,
+agents handle isolated tasks,
+plugins bundle everything together ⚡
+
+Stop guessing what goes where. The folder structure IS the system. 
+
+Comment “FOLDER” and I’ll send you the full file setup.". 

@@ -1,0 +1,1 @@
+ripasso 2026-12-20: aggiunto Mermaid Editor e le app visibili a schermo in 70 AI per lo sviluppo/Vibe coding da browser (Lovable, Firebase Studio, AI Studio).md

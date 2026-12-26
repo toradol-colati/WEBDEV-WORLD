@@ -1,0 +1,1 @@
+2026-12-20: aggiunto codice fail open e caso 3 server in 20 Web development/speed-up the website.md (sezione finita per errore anche a metà nota, segnalata con avviso)

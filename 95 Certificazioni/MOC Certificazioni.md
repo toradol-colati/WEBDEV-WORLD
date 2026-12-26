@@ -16,3 +16,6 @@ Elenchi di certificazioni per area.
 - [[tech]]
 
 Torna a [[01 Home]]
+
+%% Sezione aggiunta da AI %%
+- [[Risorse gratis per studiare (canali YouTube e siti)]]

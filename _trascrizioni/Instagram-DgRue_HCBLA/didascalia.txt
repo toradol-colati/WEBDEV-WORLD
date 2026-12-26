@@ -1,0 +1,15 @@
+2,378 likes, 171 comments - neuron.machinelearning su November 27, 2026: "8 papers that built modern AI.
+
+Most engineers have heard of them. Few have actually read them.
+
+ResNet → Attention → BERT → Scaling Laws → GPT-3 → Diffusion → LoRA → RLHF
+
+Every model you use today stands on these 8 PDFs: deeper networks, the transformer, pre-training, the scaling rules, in-context learning, image generation, cheap fine-tuning and human feedback.
+
+All of them are free on arXiv. Read one per week and you’re done in 2 months.
+
+Comment “PAPERS” and I’ll DM you all 8 links.
+
+What’s your score? Drop your x/8 below. No lying 👇
+
+#machinelearning #deeplearning #ai #research #llm". 

@@ -1,0 +1,1 @@
+2026-12-20: aggiunto in 60 Design/some designs.md il codice completo di glass.ts (paintMap) e le pagine della dashboard

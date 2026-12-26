@@ -1,0 +1,1 @@
+ripasso: aggiunta sezione in 70 AI per lo sviluppo/Claude skills and plugins.md (dettagli slide su Open SEO, Google Workspace CLI, Humanizer, Agent Skills)

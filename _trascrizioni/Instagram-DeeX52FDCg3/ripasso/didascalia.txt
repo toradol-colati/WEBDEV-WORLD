@@ -1,0 +1,17 @@
+2,029 likes, 16 comments - aryanbuildsai su October 14, 2026: "Most of your correlation matrix is noise, and there is a theorem that tells you exactly which part.
+
+Four quant projects that go past moving averages and teach the math real desks use:
+
+Marchenko-Pastur - run it on a real stock correlation matrix and see which eigenvalues are signal and which are indistinguishable from noise. Then build a portfolio from the raw and the cleaned matrix and compare them out of sample.
+
+Kalman filter- a fixed hedge ratio assumes the relationship between two stocks never changes, but it drifts. Let a Kalman filter update the hedge ratio every day and test it against rolling OLS.
+
+Almgren-Chriss- selling a large position fast moves the price against you, and selling slowly leaves you exposed to the market. Solve for the schedule that balances the two for different levels of risk aversion.
+
+Avellaneda-Stoikov- Simulate a market maker that shifts its quotes as inventory builds up, and check whether inventory-aware quoting really narrows the range of outcomes.
+
+These are harder than a beginner list. The full derivations are master’s level, but a strong 3rd or 4th year with linear algebra and basic stats can build them. You don’t need to derive them to build them, but you should be able to explain every parameter.
+
+Save this and pick one, then tell me what breaks.
+
+#math #finance #quantfinance #studygram #student". 

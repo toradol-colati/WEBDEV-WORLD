@@ -1,0 +1,1 @@
+ripasso 2026-12-20: aggiunte modalità e righe del README in 20 Web development/Integrazioni/web scraping.md

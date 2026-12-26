@@ -1,0 +1,1 @@
+ripasso 2026-12-20: aggiunti in fondo a 90 Finanza e UGT terminal/UGT useful project ideas.md codice trade_log e filtro ATR, metriche V1/V2, esempio di validazione REJECTED, Trade & Model Registry

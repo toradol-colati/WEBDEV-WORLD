@@ -1,0 +1,15 @@
+blunt.by.rushi su December 17, 2026: "Comment “PROJECTS” and I’ll send you the starter code for all 5 👇
+
+Most finance resumes say “proficient in Python.” Few prove it.
+
+5 quant projects you can build in a weekend:
+
+5️⃣ EWMA crossover backtest
+4️⃣ Monte Carlo price simulator
+3️⃣ Sharpe ratio dashboard
+2️⃣ Pairs trading bot
+1️⃣ Efficient frontier optimizer (my pick)
+
+(Simulated data, for learning only)
+
+#quantfinance #python #financeresume #cfa #algotrading bluntbyrushi". 

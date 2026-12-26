@@ -1,0 +1,1 @@
+2026-12-20: aggiunti dettagli dal README di OmniRoute (routing strategies, calcolo dei token gratis, modi di installazione) in 70 AI per lo sviluppo/Claude skills and plugins.md

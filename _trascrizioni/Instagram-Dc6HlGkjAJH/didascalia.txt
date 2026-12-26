@@ -1,0 +1,13 @@
+2,343 likes, 975 comments - startupgeeks_ita su September 4, 2026: "Nei primi mesi di una startup lo stack di tool costa più del previsto.
+
+Hosting, database, gestione dei PDF, automazioni, assistenti AI: sommando gli abbonamenti si arriva facilmente a 500-1.500€ al mese, prima ancora di aver assunto qualcuno.
+
+Su GitHub esistono alternative open source a quasi tutti questi software.
+
+Alcune richiedono un minimo di setup tecnico, altre sono quasi plug-and-play.
+
+Abbiamo raccolto 20 tra i più utili per chi sta costruendo qualcosa oggi.
+
+Non sono compromessi al ribasso, ma progetti maturi, mantenuti da community attive, usati anche da aziende enterprise.
+
+👉 Ne trovi 10 in questo carosello. Commenta GITHUB e ti mandiamo la lista con gli altri 10, con i link diretti a ognuno dei repository.". 

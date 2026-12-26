@@ -1,0 +1,12 @@
+{
+  "title": "Video by kayvon.ai",
+  "description": "Follow me then comment “OCR” and I’ll send you the free model that reads a whole PDF in one shot.\n\nThe most boring job on Earth just got automated by China, for free. It’s called Unlimited OCR, it comes from Baidu, and it’s small enough to run on your own computer. An OCR tool takes a scanned document and turns it into text your computer can work with. Every other one chops the document into pages and loses the thread in the middle. This one reads the whole thing at once.\n\nHere’s how to use it:\n\n1. Open the free demo on Hugging Face and drop in a scanned PDF or a photo of a page. No install.\n2. Get back clean, structured text with every table and heading where it belongs.\n3. Feed it a scanned financial report and it keeps the formulas and the reading order intact.\n4. Want it local? Install the model with Python and run one file, or batch a whole folder of PDFs with the included script.\n5. Building a document search tool or a RAG pipeline? Run it as a vLLM server and delete the messy pre-processing stack you built just to handle PDFs.\n\nWhat makes this insane:\n\n✅ 3 billion parameters, 32K context, dozens of pages in a single pass\n✅ 93% on the OmniDocBench document benchmark\n✅ Runs on your own machine, your documents never leave it\n✅ MIT licensed, free for commercial use\n✅ 27,000+ stars on GitHub in a few months\n\nWhy this matters:\nContracts, invoices, scanned reports, old records. Someone in every business spends hours reading those into a system by hand. That job is now one script.\n\nFollow me then comment “OCR” and I’ll send you the link.\n\n#OCR #Baidu #opensource #GitHub #AItools documentautomation RAG machinelearning Python localAI artificialintelligence automation smallbusiness AIdeveloper productivity buildinpublic techfounder ZeroToFounder TheTechPlate",
+  "uploader": "Kayvon Jafarzadeh",
+  "uploader_id": "75705826036",
+  "webpage_url": "https://www.instagram.com/reel/DehD9WBq0Qb/",
+  "upload_date": "20261015",
+  "duration": 40.04,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DehD9WBq0Qb/"
+}

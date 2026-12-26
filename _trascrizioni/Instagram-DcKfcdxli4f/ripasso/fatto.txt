@@ -1,0 +1,1 @@
+ripasso 2026-12-20: aggiunti in 95 Certificazioni/tech.md i dettagli degli screenshot (piattaforma, livello, moduli, voti, instructor)

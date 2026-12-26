@@ -1,0 +1,12 @@
+{
+  "title": "Video by rick.theengineer",
+  "description": "Most teams don't break production because they're bad at code. They break it because a human had to remember every step.\n\nSSH into the server. Pull the latest code. Install. Build. Copy files. Restart. Hope nothing breaks.\nForget one step, like the database migration, and the site goes down with a 502 error.\n\nThat's the problem CI/CD solves. It has two halves:\n\nCI (Continuous Integration) answers one question: is this code safe to merge?\nEvery push runs the same pipeline automatically. It installs dependencies, runs the linter, runs unit and integration tests, builds the app and scans for vulnerabilities. If one check fails, the pipeline turns red and that code can't be merged until it's fixed.\n\nCD answers a different question: can we safely release it?\nThe tested code becomes a release artifact (often a Docker image). It goes to staging first, where more checks run, and then on to production.\n\nHere's the part most people mix up:\n→ Continuous DELIVERY: a human still clicks \"deploy\" before production.\n→ Continuous DEPLOYMENT: if every check passes, it ships automatically. No human needed.\n\nAnd when something still goes wrong, good pipelines don't just ask \"did the server start?\" They ask \"are health checks passing?\" They roll out to 5% of users first (a canary), then 25%, 50%, 100%, and they roll back the moment error rates spike.\n\nEverything in this video comes from a real run: real commits, real test results, a real failing test (expected $3.56, got $4), and a real GitHub Actions workflow file.\n\nThe real point of CI/CD isn't speed. It's that every release follows the exact same steps, every single time.\n\nWatch it to the end: the bug that brings production down at the end is the step that got forgotten at the start 👀\n\nSave this for your next system design interview, and send it to the friend who still deploys over SSH.\n\nWhich side does your team run: delivery or deployment? 👇\n\n#cicd #devops #githubactions #softwareengineering #coding",
+  "uploader": "RickTheEngineer",
+  "uploader_id": "41818245930",
+  "webpage_url": "https://www.instagram.com/reel/DeCf1khst4y/",
+  "upload_date": "20261003",
+  "duration": 128.746,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DeCf1khst4y/"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Video by iclosegreen",
+  "description": "comment „GIT” and i’ll send you the list: six open source repos that basically replace a whole quant desk\n\nwent through github and pulled six repos that cover every job a hedge fund pays people for. forecasting, portfolio, execution, research, bots. all free, all on your own machine\n\nwhat’s in the stack:\n1. a foundation model trained only on candles. feed it ohlcv and it gives you a forecast with uncertainty attached, not just a signal\n2. portfolio optimization on top of scikit learn. risk parity, stress tests, factor models, the stuff funds run in excel for 6 figures a year\n3. a rust based execution engine. same code for backtest and live, nanosecond level, connects to crypto exchanges and brokers\n4. market making and arbitrage bots on 140+ exchanges, users pushed over 34 billion in volume through it\n5. a crypto bot with backtesting, telegram control and a machine learning module that retrains itself\n6. an ai research workspace. you type a question in plain english, it pulls data, writes the strategy and backtests it\n\nthe part most people miss: the ai in these repos never sends orders. it forecasts, the optimizer sizes, the engine executes. keep the llm out of the order path, that’s how the real ones do it\n\nthis is for learning and research. paper trade, test everything yourself, nothing here is a recommendation to put money anywhere\n\ncomment „GIT” and i’ll send you the list: six repos, one trading system\n\n#quant #algotrading #daytrader #opensource #trading",
+  "uploader": "Filip Gajko",
+  "uploader_id": "59117682854",
+  "webpage_url": "https://www.instagram.com/reel/DcgZhLyiZ3o/",
+  "upload_date": "20260826",
+  "duration": 6.337,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DcgZhLyiZ3o/"
+}

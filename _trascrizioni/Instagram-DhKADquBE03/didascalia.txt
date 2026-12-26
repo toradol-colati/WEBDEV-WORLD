@@ -1,0 +1,17 @@
+998 likes, 588 comments - felipe.sf.insider su December 19, 2026: "Comment “CODE” and I’ll send it to you. Finally understand what your vibe coding. 
+
+Understand what you build in minutes. 
+
+Show My Code is a skill that turns any codebase into a visual explanation of what you built.
+
+Here’s how it works:
+
+1. Connect your GitHub repo or local codebase.
+2. An AI agent uses the skill and analyzes your files, dependencies, APIs and database structure.
+3. Generates a narrated video explaining your code in plain English.
+4. Builds an interactive architecture graph showing how everything connects.
+5. Click on any component to understand what it does and what depends on it.
+
+Understand, debug and improve the software you build without having to read thousands of lines of code.
+
+#startups #tech #ai #vibecoding #sanfrancisco". 

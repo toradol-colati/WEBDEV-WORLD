@@ -1,0 +1,1 @@
+2026-12-20: aggiunti dettagli (cartella claude-code-setup, fasi di Superpowers, menu di Claude Security) in 70 AI per lo sviluppo/Claude skills and plugins.md

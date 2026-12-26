@@ -1,0 +1,12 @@
+{
+  "title": "Search for Agents è la nuova funzionalità di Cloudflare che rende il ...",
+  "description": "Search for Agents è la nuova funzionalità di Cloudflare che rende il tuo sito ricercabile dagli agenti AI. È in beta e richiede un dominio già collegato a Cloudflare. Quando la attivi, Cloudflare trova le pagine del sito tramite sitemap e link, entro i limiti previsti, e crea un indice dei contenuti. Poi aggiunge alle risposte HTML le istruzioni che spiegano agli agenti come fare una ricerca. Un agente che arriva sul sito può leggere queste istruzioni, inviare una richiesta e ricevere i contenuti pertinenti, invece di visitare le pagine una per una. Oltre a GET, la ricerca supporta QUERY, il nuovo metodo HTTP che permette di inviare la richiesta nel corpo invece che nell'URL. Attenzione: indicizza solo i contenuti che vuoi rendere ricercabili pubblicamente. Search for Agents: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/ #ai #cloudflare #agentiai #sitoweb #intelligenzaartificiale",
+  "uploader": "dario.fontanel",
+  "uploader_id": "7374700421485757473",
+  "webpage_url": "https://www.tiktok.com/@dario.fontanel/video/7714835338610396438",
+  "upload_date": "20261204",
+  "duration": 56,
+  "extractor_key": "TikTok",
+  "categoria": "webdev",
+  "url_salvato": "https://www.tiktok.com/@dario.fontanel/video/7714835338610396438"
+}

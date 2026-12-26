@@ -1,0 +1,1 @@
+ripasso 2026-12-19: aggiunti nomi di skill/agent e badge dal README di ECC in 70 AI per lo sviluppo/Claude skills and plugins.md
