@@ -50,3 +50,6 @@ Torna a [[01 Home]]
 %% Sezione aggiunta da AI %%
 - [[A-B test e conversioni]]
 - [[Costi cloud e limiti di spesa]]
+
+%% Sezione aggiunta da AI: 2026-12-27 %%
+- [[05 Albero decisionale webdev]]

@@ -36,3 +36,6 @@ Punto di partenza del vault. Ogni area ha un indice (MOC) che elenca le sue note
 %% Sezione aggiunta da AI: 2026-12-19 %%
 ## Guida generale
 - [[04 Guida generale webdev]]: istruzioni sempre valide e algoritmo decisionale per siti, webapp, app, loghi e video
+
+%% Sezione aggiunta da AI: 2026-12-27 %%
+- [[05 Albero decisionale webdev]]: dalla richiesta del cliente a cosa costruire; si parte da qui, poi la guida 04 dice come

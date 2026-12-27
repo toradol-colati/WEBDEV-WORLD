@@ -186,3 +186,6 @@ Per quando Claude fa mappe concettuali, grafici o pagine che funzionano ma sono 
 - [[design with AI#30 micro-interazioni per UI designer, parte 2 (post @gfx.om)]]: checklist di 30 micro-interazioni da chiedere nei prompt
 - [[SEO best practices#Tutta la SEO in una pagina: le 6 aree (video @seo.with.advik)]]: checklist SEO in 6 aree, dal contenuto all'AI
 - [[helpful github skills#Show My Code: video e mappa del tuo codebase (post @felipe.sf.insider)]]: video e grafo per capire qualsiasi codebase
+
+%% Sezione aggiunta da AI: 2026-12-27 %%
+- [[05 Albero decisionale webdev]]: scegliere obiettivo, dove, funzioni, grafica ed evergreen per qualunque prodotto

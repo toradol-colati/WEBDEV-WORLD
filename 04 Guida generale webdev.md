@@ -2,8 +2,8 @@
 autore: ai
 stato: non-verificato
 creato: 2026-12-19
-aggiornato: 2026-12-19
-versione: 3
+aggiornato: 2026-12-27
+versione: 4
 evergreen: true
 tags: [guida, webdev, checklist, algoritmo]
 ---
@@ -21,19 +21,13 @@ Costruita leggendo le note del vault, comprese le trascrizioni dei video salvati
 
 ## 1. Il progetto passo per passo
 
-### 1.1 Prima di costruire
+### 1.1 La richiesta del cliente
 
-- Con l'AI si costruisce in fretta, quindi il rischio più grosso è costruire in fretta la cosa sbagliata. Nella lista salvata la prima causa di fallimento delle startup è scalare troppo presto, la seconda è che nessuno ha bisogno del prodotto ([[launching#Le 20 ragioni per cui le startup falliscono (post @therevenuecoaches)]], percentuali \[da verificare\]).
-- Prima di scrivere codice, mettere alla prova l'idea: il problema è reale? chi sono i concorrenti veri? chi sono i primi 10 clienti? I prompt alla Paul Graham sono in [[prompts]].
-- Fare un premortem: dire a Claude che il piano è già fallito, farsi scrivere l'autopsia e poi i segnali d'allarme da controllare settimana per settimana ([[prompts#Premortem: 5 prompt per far fallire il piano prima di lanciarlo (post @quentin_aimarketing)]]).
-- Per un giudizio esterno usare una giuria al posto di un solo parere: LLM Council (5 consiglieri), /jury (12 agenti), Council of High Intelligence ([[Claude skills and plugins]], sezione "Consulenza e mentorship" di [[03 Evergreen]]).
-- Messaggio, prezzo e annuncio si possono provare su una folla di clienti simulati prima che su quelli veri: MiroFish e MatrAIx ([[launching]], [[A-B test e conversioni#MatrAIx: A/B test su 8 miliardi di persone sintetiche (video @datapizza)]], affidabilità delle simulazioni \[da verificare\]). Servono come primo filtro; la prova vera restano i clienti.
-- Arrivare per secondi può essere un vantaggio: un mercato affollato vuol dire domanda già validata e punti deboli dei concorrenti già visibili ([[launching#Arrivare tardi non è uno svantaggio (post @startupstealth)]]).
-- Prima di fissare un prezzo, calcolare il punto di pareggio: unità di pareggio = costi fissi ÷ (prezzo − costo variabile per unità). Errore comune: mettere il fatturato al posto del margine nella formula ([[Break-even analysis]]).
-- Impostare Claude come mentore critico, una volta per tutte nelle preferenze personali, perché di default tende a darti ragione ([[Claude (strumenti)#Claude come mentore critico, non "yes machine" (video @nowyouknow_ai)]]).
-- Esempi:
-  - un premortem: "Sono passati sei mesi da oggi e questo piano è fallito del tutto. Scrivi l'autopsia: le 7 cause più probabili, in ordine" (prompt completo, in inglese, nella nota);
-  - da evitare: chiedere a Claude "è un buon piano?" e prendere il sì come una validazione. Chiesto così, Claude cerca motivi per dire di sì.
+- Si parte da una richiesta reale. Lo scopo è dare in fretta un prodotto di qualità a più clienti possibile, riusando basi e moduli già pronti.
+- **Cosa** costruire lo decide [[05 Albero decisionale webdev]]: obiettivo, dove essere presente, funzioni, interfaccia, evergreen. Questa guida spiega **come** costruirlo.
+- Claude compila da solo le risposte che trova sul sito, sulla scheda Google e sui social del cliente, poi fa al massimo 5 domande tutte insieme.
+- Il risultato è `docs/SCHEDA-PROGETTO.md`, approvata prima di scrivere codice.
+- Se il prodotto è tuo e l'idea va ancora messa alla prova, vedi la sezione 8.
 
 ### 1.2 Obiettivo: una frase, un utente, un'azione
 
@@ -72,13 +66,13 @@ Costruita leggendo le note del vault, comprese le trascrizioni dei video salvati
 - Lo stack si sceglie partendo dalle domande sul prodotto: serve un login? ci sono dati degli utenti? serve il tempo reale? serve lo store? chi lo manterrà?
 - Partire dal minimo gratuito e pagare solo quando il business lo giustifica: "non ti serve un'infrastruttura per 10 milioni di utenti quando ne hai 10" ([[Providers#Stack gratis per lanciare una startup a 0 $/mese (video @peterstewiestartup)]]).
 - Stack di riferimento presenti nel vault (limiti dei piani gratuiti \[da verificare\]):
-  - sito statico: GitHub Pages con deploy automatico da GitHub Actions a ogni push ([[Git e CI-CD#Deploy automatico di un sito statico su GitHub Pages (video @didof.dev)]]), oppure Cloudflare Pages o Workers. Pages resta supportato e Workers ha più funzioni (verificato il 19/12/2026); la descrizione di un video dice che Cloudflare consiglia Workers per i progetti nuovi \[da verificare\];
+  - sito statico (per i clienti usare Cloudflare: GitHub Pages esclude i siti di attività commerciali, verificato il 27/12/2026): GitHub Pages con deploy automatico da GitHub Actions a ogni push ([[Git e CI-CD#Deploy automatico di un sito statico su GitHub Pages (video @didof.dev)]]), oppure Cloudflare Pages o Workers. Pages resta supportato e Workers ha più funzioni (verificato il 19/12/2026); la descrizione di un video dice che Cloudflare consiglia Workers per i progetti nuovi \[da verificare\];
   - webapp a costo quasi zero: Cloudflare Pages + Convex (backend reattivo) + Better Auth + PostHog + Cloudflare R2 ([[Providers]]);
-  - variante "classica": Vercel + Supabase + Clerk + Sentry + Stripe, circa 21 $/mese con l'abbonamento a Claude ([[Providers#Quanto costa lanciare una startup con l'AI: circa 21 $/mese (video @tommyunchain)]]);
+  - variante "classica" (il piano gratuito di Vercel vale solo per uso non commerciale, verificato il 27/12/2026): Vercel + Supabase + Clerk + Sentry + Stripe, circa 21 $/mese con l'abbonamento a Claude ([[Providers#Quanto costa lanciare una startup con l'AI: circa 21 $/mese (video @tommyunchain)]]);
   - app iOS + Android: React Native (con Expo) + Supabase + RevenueCat + PostHog ([[multi-OS tech stack#Lo stack per un'app iOS + Android (video @peterstewiestartup)]]);
-  - servizi pronti al posto di pezzi di backend scritti a mano: Clerk, Algolia, SendGrid, Cloudinary ([[list of APIs#API che sostituiscono intere funzioni del backend (post @coding_cosmos)]]).
+  - servizi pronti al posto di pezzi di backend scritti a mano: Clerk, Algolia, Resend (SendGrid ha tolto il piano gratuito nel 2025, verificato il 27/12/2026), Cloudinary ([[list of APIs#API che sostituiscono intere funzioni del backend (post @coding_cosmos)]]).
 - Per le app: nativo (Swift, Kotlin) se servono prestazioni massime o funzioni native profonde; React Native + Expo o Flutter per una sola codebase; PWA se lo store non serve ([[Scelta della tecnologia per app]]).
-- Prototipi da mostrare in giornata: Lovable, Firebase Studio, Google AI Studio. Vanno bene per progetti piccoli e veloci; per un prodotto vero controllare prima se il codice si può esportare ([[Vibe coding da browser (Lovable, Firebase Studio, AI Studio)]]).
+- Prototipi da mostrare in giornata: Lovable, Google AI Studio (Firebase Studio chiude il 22/3/2027, verificato il 27/12/2026). Vanno bene per progetti piccoli e veloci; per un prodotto vero controllare prima se il codice si può esportare ([[Vibe coding da browser (Lovable, Firebase Studio, AI Studio)]]).
 - Non far reinventare all'AI i componenti di base: scegliere a inizio progetto una libreria di primitive (Radix UI o Base UI) e creare il design system su ui.shadcn.com ([[Primitives]]). Un dropdown fatto bene richiede collision detection, chiusura col clic fuori e accessibilità.
 - Esempi:
   - un sito vetrina per un'attività locale: statico, nessun database, nessun login;
@@ -301,18 +295,19 @@ Le regole della sezione 1 valgono per tutti. Qui ci sono solo le aggiunte specif
 10. **Fargli vedere e provare il risultato.** Chrome DevTools MCP e Playwright: Claude vede console, rete e screenshot invece di tirare a indovinare (1.5). Reticle apre l'app vera quando l'agente dice di aver finito e indica le righe da correggere ([[Claude skills and plugins#5 repo per non far rovinare il progetto all'agente (video @aistewie)]], repo \[da verificare\]).
 11. **Controllare le skill prima di installarle.** Una skill gira con i permessi dell'agente: SkillSpector di NVIDIA o una lettura del repo prima di installarla ([[AI for cybersecurity#Controllare le skill prima di installarle (video @semplice.ai)]]).
 12. **Le azioni irreversibili le approvi tu.** Deploy in produzione (con la continuous delivery un umano clicca "deploy"), cancellazione di risorse cloud o di dati, email a utenti veri, pubblicazione sugli store, acquisti: Claude prepara e chiede, tu confermi ([[Git e CI-CD]], [[Costi cloud e limiti di spesa]]). I checkpoint di Claude Code (`/rewind`) riportano indietro solo i file modificati dagli strumenti di modifica di Claude: un file cambiato solo da un comando nel terminale, le modifiche di molti subagent, un deploy o un'email già partita restano come sono. Per il codice la rete di sicurezza vera è Git (verificato il 19/12/2026 sulla documentazione di Claude Code).
-13. **Mentore, non yes machine.** Claude deve contraddirti quando sbagli; per le decisioni grosse, council o giuria (1.1).
+13. **Mentore, non yes machine.** Claude deve contraddirti quando sbagli; per le decisioni grosse, council o giuria (sezione 8).
 14. **Le cifre dei video si verificano.** Prezzi, piani gratuiti, stelle su GitHub, percentuali di conversione e comandi d'installazione presi da un reel sono indizi. Si controllano sul sito o sul repo ufficiale prima di usarli.
    - Esempio: la nota sui costi cloud diceva che su AWS un tetto di spesa vero non esiste; la verifica del 19/12/2026 ha trovato gli spend limit per progetto (1.11).
 
 ## 4. Quale strada prendere: un algoritmo
 
+**Dal 27/12/2026 i passi 0-2 li fa [[05 Albero decisionale webdev]]**, più completo; se i due dicono cose diverse, vale l'albero. Da qui servono i passi 3-10.
+
 Schema costruito sulle note del vault. I passi 0-3 decidono cosa costruire e come; i passi 4-6 come costruirlo con l'AI; il passo 7 è un cancello: se una risposta è "no", non si pubblica. Il passo 10 raccoglie i casi che lo schema non copre.
 
 ```
 0. obiettivo = una frase: utente + problema + UNA azione        (1.2)
-   se non sai scriverla → stop: valida l'idea (prompt PG, premortem, council)  (1.1)
-   c'è un prezzo? → punto di pareggio prima di fissarlo          (1.1)
+   si ricava dalla richiesta del cliente: rami 0 e 1 di "05 Albero decisionale webdev"  (1.1)
 
 1. che prodotto è?
      sito vetrina / landing   → 2.1
@@ -324,11 +319,11 @@ Schema costruito sulle note del vault. I passi 0-3 decidono cosa costruire e com
      dApp / Web3              → 2.7
 
 2. stack                                                      (1.4)
-     prototipo da mostrare in giornata → Lovable / Firebase Studio (solo prototipi)
-     contenuti che cambiano poco, niente login → statico (GitHub Pages / Cloudflare)
+     prototipo da mostrare in giornata → Lovable / Google AI Studio (solo prototipi)
+     contenuti che cambiano poco, niente login → statico (Astro su Cloudflare)
      utenti + dati:
-        tempo reale o collaborativo → backend reattivo (Convex)
-        altrimenti                  → Postgres gestito (Supabase) + auth pronta (Clerk / Better Auth)
+        scelta normale                       → Convex + Better Auth
+        report SQL, dati già in Postgres     → Supabase
      pagamenti → Stripe; paywall deciso dal server (Polar / Autumn)
      app: serve lo store?
         no                              → PWA
@@ -398,7 +393,7 @@ Schema costruito sulle note del vault. I passi 0-3 decidono cosa costruire e com
 
 ## 5. Checklist finale
 
-- Obiettivo: una frase, un utente, un'azione; la stessa frase in PRD, homepage, store e lancio. Prezzo sopra il punto di pareggio.
+- Obiettivo: una frase, un utente, un'azione; la stessa frase in PRD, homepage, store e lancio.
 - Documenti: PRD, design system, architettura, regole per l'agente; database e sicurezza se ci sono utenti.
 - Stack: il minimo che serve; servizi pronti per auth, pagamenti, email; niente SPA solo client se serve la SEO.
 - Design: primitive, design system, nessun segnale "AI" non voluto, regole UX, skeleton.
@@ -415,7 +410,7 @@ Schema costruito sulle note del vault. I passi 0-3 decidono cosa costruire e com
 
 Fonti nel vault (tutte con `stato: non-verificato` o con riquadri "Da verificare"):
 
-- Impostazione e validazione: [[prompts]], [[launching]], [[Break-even analysis]], [[A-B test e conversioni]], [[03 Evergreen]] (sezione "Consulenza e mentorship").
+- Impostazione e, per i prodotti tuoi, validazione: [[prompts]], [[launching]], [[Break-even analysis]], [[A-B test e conversioni]], [[03 Evergreen]] (sezione "Consulenza e mentorship").
 - Lavoro con Claude: [[Claude project structure]], [[Claude (strumenti)]], [[Claude skills and plugins]], [[Antigravity plugins]], [[VScode]], [[coding-design patterns]], [[Vibe coding da browser (Lovable, Firebase Studio, AI Studio)]], [[share localhost (in VS Code)]].
 - Stack e servizi: [[Providers]], [[Primitives]], [[list of APIs]], [[Scelta della tecnologia per app]], [[multi-OS tech stack]], [[Pubblicazione sugli store]].
 - Design e testi: [[design with AI]], [[AI crap to avoid]], [[palettes]], [[some designs]], [[4+3 logos]], [[3D logo]].
@@ -457,6 +452,23 @@ Lacune del vault emerse scrivendo questa guida: contratti e preventivi per clien
 - v1, 19/12/2026: prima stesura dalle note del vault.
 - v2, 19/12/2026, primo giro di valutazione e correzione: rimandi alle fonti corretti; fatti verificati online (regole di Karpathy, spend limit AWS, partita IVA, EAA e microimprese, crawler AI e JavaScript, `llms.txt`, cookie, Gmail, costi degli store); tolte le formule "non è X, è Y"; nuova sezione 1.6 sui testi (le sezioni successive scalano di un numero); regole per Claude da 12 a 14, con esempi; esempi "da evitare" in tutte le sezioni della parte 1; percorso del vault per Claude Code.
 - v3, 19/12/2026, secondo giro di valutazione e correzione: corretti un errore di grammatica, una contraddizione sui documenti del sito vetrina (tre o quattro) e un rimando sbagliato nell'algoritmo; spiegate al primo uso le sigle (CTA, SPA, RLS, E-E-A-T, skeleton, optimistic UI, blue-green); segnate \[da verificare\] tre affermazioni rimaste senza conferma (rifiuto facile quanto il consenso, contenuto delle linee guida AgID, Autumn); verificati i costi degli store e i limiti di `/rewind`; il passo 7 ora salva la tabella dei controlli in `docs/LANCIO.md`.
+- v4, 27/12/2026: la guida parte dalla richiesta del cliente. La validazione dell'idea, che era la sezione 1.1, è spostata per intero nella sezione 8. I passi 0-2 dell'algoritmo rimandano a [[05 Albero decisionale webdev]]. Aggiornati i servizi non più adatti ai siti dei clienti (GitHub Pages, Vercel gratuito, SendGrid, Firebase Studio).
+
+## 8. Appendice: mettere alla prova un'idea, solo per prodotti tuoi
+
+Nei lavori per i clienti questa parte si salta.
+
+- Con l'AI si costruisce in fretta, quindi il rischio più grosso è costruire in fretta la cosa sbagliata. Nella lista salvata la prima causa di fallimento delle startup è scalare troppo presto, la seconda è che nessuno ha bisogno del prodotto ([[launching#Le 20 ragioni per cui le startup falliscono (post @therevenuecoaches)]], percentuali \[da verificare\]).
+- Prima di scrivere codice, mettere alla prova l'idea: il problema è reale? chi sono i concorrenti veri? chi sono i primi 10 clienti? I prompt alla Paul Graham sono in [[prompts]].
+- Fare un premortem: dire a Claude che il piano è già fallito, farsi scrivere l'autopsia e poi i segnali d'allarme da controllare settimana per settimana ([[prompts#Premortem: 5 prompt per far fallire il piano prima di lanciarlo (post @quentin_aimarketing)]]).
+- Per un giudizio esterno usare una giuria al posto di un solo parere: LLM Council (5 consiglieri), /jury (12 agenti), Council of High Intelligence ([[Claude skills and plugins]], sezione "Consulenza e mentorship" di [[03 Evergreen]]).
+- Messaggio, prezzo e annuncio si possono provare su una folla di clienti simulati prima che su quelli veri: MiroFish e MatrAIx ([[launching]], [[A-B test e conversioni#MatrAIx: A/B test su 8 miliardi di persone sintetiche (video @datapizza)]], affidabilità delle simulazioni \[da verificare\]). Servono come primo filtro; la prova vera restano i clienti.
+- Arrivare per secondi può essere un vantaggio: un mercato affollato vuol dire domanda già validata e punti deboli dei concorrenti già visibili ([[launching#Arrivare tardi non è uno svantaggio (post @startupstealth)]]).
+- Prima di fissare un prezzo, calcolare il punto di pareggio: unità di pareggio = costi fissi ÷ (prezzo − costo variabile per unità). Errore comune: mettere il fatturato al posto del margine nella formula ([[Break-even analysis]]).
+- Impostare Claude come mentore critico, una volta per tutte nelle preferenze personali, perché di default tende a darti ragione ([[Claude (strumenti)#Claude come mentore critico, non "yes machine" (video @nowyouknow_ai)]]).
+- Esempi:
+  - un premortem: "Sono passati sei mesi da oggi e questo piano è fallito del tutto. Scrivi l'autopsia: le 7 cause più probabili, in ordine" (prompt completo, in inglese, nella nota);
+  - da evitare: chiedere a Claude "è un buon piano?" e prendere il sì come una validazione. Chiesto così, Claude cerca motivi per dire di sì.
 
 ---
 Indice: [[01 Home]]
