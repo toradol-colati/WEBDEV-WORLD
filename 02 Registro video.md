@@ -986,3 +986,4 @@ stato: non-verificato
 | 2026-12-28 | [adham.coach: "93 million views in just one day!"](https://www.instagram.com/reel/DhcwFQAC-Cj/) | scartato | reel di kickboxing per bambini (palestra con sponsor Layker), nel parlato c'è solo un conteggio, nessun contenuto tecnico |
 | 2026-12-28 | [football_a7k: "Golden era👑"](https://www.instagram.com/reel/DhdBW1_orQF/) | scartato | edit calcistico (Kaká, Milan in Champions) con musica, nessun contenuto tecnico |
 | 2026-12-28 | [apo.llineo: "ei"](https://www.tiktok.com/@6557579927670112261/video/7723317636448275751) | scartato | selfie in lip-sync su una canzone, nessun contenuto tecnico (categoria "webdev" sbagliata) |
+| 2026-12-28 | [alfio.arcifa.magi: "#dog #animal"](https://www.tiktok.com/@7379271765216052256/video/7724466850586742055) | scartato | cucciolo di cane con canzone e testo "aiutatemi a trovare un nome", nessun contenuto tecnico (categoria "webdev" sbagliata) |
