@@ -984,3 +984,5 @@ stato: non-verificato
 | 2026-12-28 | [il.dealer.dei.meme: meme "Sborra Files"](https://www.instagram.com/p/DhIgL75Rxu0/) | scartato | carosello di 1 slide: meme satirico su Trump, nessun contenuto tecnico |
 | 2026-12-28 | [tamarr173: "Came for the Colosseum, got a pyramid"](https://www.tiktok.com/@7698310933001536535/video/7723738417414016295) | scartato | clip di viaggio (Piramide Cestia a Roma) con musica, nessun contenuto tecnico (categoria "webdev" sbagliata) |
 | 2026-12-28 | [adham.coach: "93 million views in just one day!"](https://www.instagram.com/reel/DhcwFQAC-Cj/) | scartato | reel di kickboxing per bambini (palestra con sponsor Layker), nel parlato c'è solo un conteggio, nessun contenuto tecnico |
+| 2026-12-28 | [football_a7k: "Golden era👑"](https://www.instagram.com/reel/DhdBW1_orQF/) | scartato | edit calcistico (Kaká, Milan in Champions) con musica, nessun contenuto tecnico |
+| 2026-12-28 | [apo.llineo: "ei"](https://www.tiktok.com/@6557579927670112261/video/7723317636448275751) | scartato | selfie in lip-sync su una canzone, nessun contenuto tecnico (categoria "webdev" sbagliata) |
