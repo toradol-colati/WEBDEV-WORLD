@@ -979,3 +979,4 @@ stato: non-verificato
 | 2026-12-27 | [aaf0d1: meme Secret Wars / Doctor Doom](https://www.tiktok.com/@7652819490610512916/video/7723311489708248321) | scartato | meme sui film Marvel, nessun contenuto tecnico (categoria "webdev" sbagliata) |
 | 2026-12-27 | [lacuccuru: "il tuo ragazzo ha il diritto di..."](https://www.tiktok.com/@6886434935877141510/video/7723989828617899297) | scartato | quiz sulle relazioni di coppia, nessun contenuto tecnico (categoria "webdev" sbagliata) |
 | 2026-12-27 | [sottoalpontos__: meme "è questa la tua carta?"](https://www.instagram.com/p/DhawDazMuFJ/) | scartato | carosello di 1 slide: meme volgare su un prestigiatore, nessun contenuto tecnico |
+| 2026-12-28 | [rmafc.fxt: meme Donnarumma / Man City](https://www.tiktok.com/@7715862472679375894/video/7723717067878272278) | scartato | meme calcistico (papera del portiere in Newcastle-Man City), nessun contenuto tecnico (categoria "tek" sbagliata) |
