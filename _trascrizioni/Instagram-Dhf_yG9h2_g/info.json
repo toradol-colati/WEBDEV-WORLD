@@ -1,0 +1,12 @@
+{
+  "title": "Video by rootcausefyi",
+  "description": "Zoom far enough into a photo-scanned 3D texture and it turns to blurry mush. MapSynth grows the surface from math instead — simulating how bark splits, leaves fall and rot, and rock fractures and weathers.\n\nDeveloper Andreas Xirtus (X: andreasxirtus) open-sourced the Rust project under MPL-2.0. Per the GitHub README, MapSynth replaces 11.0 MB of four 1k scanned surface JPEGs (forest floor, willow bark, rock face, and mud and leaves) with 92 KB of Rust and fitted curves — generating tileable albedo, normal, roughness, and height maps at any resolution in roughly 2.8 seconds on 4 CPU cores.\n\nNote on the name: the project was renamed from Matsynth to MapSynth to avoid colliding with HuggingFace's MatSynth PBR dataset. And the README is candid about current limits: at forest viewing distance the materials hold up, while up close bark scales, grass blades, and rock joints still read as synthetic.\n\nGitHub: github.com/xirtus/Mapsynth\n\nClip credit: Andreas Xirtus (X: andreasxirtus, Dec 25, 2026). Original demo is silent; minimal D-Dorian instrumental bed added by Root Cause.\n\nSupported by Dart (dartai.com); no editorial input. Original demonstration clip by Andreas Xirtus.",
+  "uploader": "Root Cause",
+  "uploader_id": "58353379353",
+  "webpage_url": "https://www.instagram.com/reel/Dhf_yG9h2_g/",
+  "upload_date": "20261228",
+  "duration": 17.28,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/Dhf_yG9h2_g/"
+}
