@@ -54,3 +54,21 @@ Riguarda la ditta individuale (anche forfettaria), non la s.r.l.: secondo il vid
 
 > [!quote]- Trascrizione
 > Se vendi software in partita IVA potresti smettere di versare i contributi completamente. Ma come? Il mio commercialista mi ha detto che devo pagare 4.000 euro di contributi minimi anche se fatturo zero. Questo perché in Italia per alcuni consulenti quando apri una ditta individuale sei automaticamente un professionista, un commerciante o un artigiano, dimenticandosi completamente del settore dell'industria. Recentemente abbiamo aperto la partita IVA a un nostro cliente che produce e commercializza un software in abbonamento, un SAS. E sapete cosa ci ha detto l'IMS? Che la sua attività ricade nel settore dell'industria e come tale non deve essere iscritto alla gestione commercianti. Esiste anche un codice ATECO specifico, il 582900, per il quale l'IMS prevede espressamente l'inquadramento industriale. E sapete cosa significa questo? Che una ditta individuale correttamente inquadrata nel settore industria non versa nessun contributo IMSS. Zero contributi minimi e zero contributi a percentuale. Non è un'agevolazione fiscale, non è un bonus, non è un escamotage. È semplicemente il corretto inquadramento dell'attività economica. Il problema è che ci sono ancora tanti consulenti che pretendono di inquadrare correttamente le imprese digitali non conoscendone per niente il modello di business. E a pagare il prezzo di questa superficialità, purtroppo, sono gli imprenditori. Se hai un SAS o stai pensando di lanciarne uno, seguici. Su Justo ci occupiamo anche di questo.
+
+%% Sezione aggiunta da AI: video del 2026-12-29 %%
+### Holding sopra la s.r.l. per non pagare subito il 26% sui dividendi (post @21leloup)
+Carosello ironico ("Evasori legali edition", "ovviamente sto scherzando… ma non troppo"), ma lo schema holding è reale e si collega al punto "26% sugli utili distribuiti" in cima alla nota.
+- **Schema**: apri una s.r.l. operativa e una holding; la holding detiene le quote della s.r.l. in cui sei socio; gli utili vengono distribuiti alla holding e lì reinvestiti, invece di portarli subito a te come persona fisica.
+- Così il 26% sui dividendi lo paghi solo quando i soldi arrivano davvero a te.
+- La didascalia avverte: "la carta aziendale non è il portafoglio personale"; holding, distribuzione degli utili e reinvestimenti vanno usati "rispettando le regole".
+- Post: https://www.tiktok.com/@21leloup/video/7724681751573908769
+
+#### Da verificare
+- Quanto paga la holding sui dividendi ricevuti dalla s.r.l. (il post non lo dice): da chiedere al commercialista, insieme ai costi di gestione di una seconda società.
+- La slide 3 ("spendete solo con la carta aziendale", "dichiarate un G class come autocarro") è una battuta: spese personali con la carta aziendale e auto di lusso spacciate per autocarri sono proprio ciò che la didascalia dice di non fare.
+
+> [!quote]- Testo delle slide
+> Slide 1 (foto di contanti, un orologio Cartier e un certificato di diamanti): "Ora vi spiego come abbassare il carico fiscale in Italia (Evasori legali edition)"
+> Slide 2: "1. Aprite una SRL. 2. Aprite una holding. 3. Fate detenere alla holding le quote della SRL in cui siete soci 4. Distribuite gli utili alla holding e reinvestiteli, senza portarli subito nella vostra disponibilità personale."
+> Slide 3 (foto di una Mercedes Classe G): "Spendete solo con la carta aziendale non spostate i soldi per non pagare il 26% sui dividendi. Scaricate tutto e dichiarate un G class come autocarro"
+> Didascalia: "Ovviamente sto scherzando… ma non troppo. 😂 La differenza tra chi si lamenta continuamente delle tasse e chi fa impresa è anche conoscere gli strumenti messi a disposizione dalla normativa fiscale. Holding, distribuzione degli utili, reinvestimenti e pianificazione fiscale non sono trucchi magici: sono strumenti che vanno compresi e utilizzati correttamente, rispettando le regole. E no, la carta aziendale non è il portafoglio personale. Prima che qualcuno prenda il video come un tutorial. 😂 L'ignoranza fiscale costa. La conoscenza, invece, può fare la differenza."

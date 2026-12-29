@@ -1,0 +1,12 @@
+{
+  "title": "Video by tokens.per.second",
+  "description": "Make your vibe-coded app production ready. Save these 16 prompts and give them to Claude one at a time, because if you paste them all at once you won't be able to check what it changed.\nMake it fast:\n1. Find my slowest database queries and add the right indexes\n2. Cache the pages that rarely change\n3. Compress my images and serve a smaller size on phones\n4. Load long lists page by page\nMake it safe:\n5. Move every API key to the server, so none are left in the frontend code\n6. Check on the server that a user owns a record before you show it or change it\n7. Limit login attempts\n8. Validate every input on the server\nSurvive real users:\n9. Add an idempotency key, so a double tap on pay charges once\n10. Send emails from a background job\n11. Put a timeout on every call to an outside API\n12. Retry failed calls, wait longer each time, then stop\nLet me sleep:\n13. Back up the database every night and test that the restore works\n14. Write tests for sign-up and payment\n15. Alert me when errors jump\n16. Give me one command that rolls back to the last version\nNo time for all of it? I'd start with 5, 6 and 13, since a leaked key or a lost database is what you can't undo.\nWhich one's your app missing? Comment the number.\nSend this to a friend who vibe codes. Follow for AI, explained from the inside.\n#vibecoding #claudecode #webdevelopment",
+  "uploader": "AI Explained for Devs",
+  "uploader_id": "55374168607",
+  "webpage_url": "https://www.instagram.com/reel/DhdafA-yVo-/",
+  "upload_date": "20261227",
+  "duration": 70.208,
+  "extractor_key": "Instagram",
+  "categoria": "instagram",
+  "url_salvato": "https://www.instagram.com/reel/DhdafA-yVo-/"
+}

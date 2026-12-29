@@ -231,3 +231,33 @@ Riferito alla checklist legale prima di pubblicare (font, privacy policy, banner
 
 %% Sezione aggiunta da AI: video del 2026-12-23 %%
 - 10 cose che un utente normale fa e che rompono un'app vibe-coded (doppio tap su "paga", foto HEIC da iPhone, niente "elimina account"...): [[Testing#10 modi in cui un utente normale rompe un'app vibe-coded (video @ryannaghib)]]
+
+%% Sezione aggiunta da AI: video del 2026-12-29 %%
+### 16 prompt per rendere un'app vibe-coded pronta per la produzione (video @tokens.per.second)
+Sedici prompt da dare a Claude **uno alla volta**: se li incolli tutti insieme non riesci a controllare cosa ha cambiato. Divisi in quattro gruppi (testo esatto dalla didascalia):
+- **Make it fast** (vedi [[speed-up the website]])
+  1. Find my slowest database queries and add the right indexes
+  2. Cache the pages that rarely change
+  3. Compress my images and serve a smaller size on phones
+  4. Load long lists page by page
+- **Make it safe** (vedi [[prompts for cybersecurity]], [[other basic concepts]])
+  5. Move every API key to the server, so none are left in the frontend code
+  6. Check on the server that a user owns a record before you show it or change it
+  7. Limit login attempts
+  8. Validate every input on the server
+- **Survive real users**
+  9. Add an idempotency key, so a double tap on pay charges once
+  10. Send emails from a background job
+  11. Put a timeout on every call to an outside API
+  12. Retry failed calls, wait longer each time, then stop
+- **Let me sleep**
+  13. Back up the database every night and test that the restore works (vedi [[make backups]])
+  14. Write tests for sign-up and payment (vedi [[Testing]])
+  15. Alert me when errors jump
+  16. Give me one command that rolls back to the last version
+- Se non hai tempo per tutti, l'autore parte da **5, 6 e 13**: una chiave trapelata o un database perso non si possono rimediare.
+- Nel video ogni prompt ha una schermata con titolo (es. "Hide your API keys", "Emails in background", "Roll back") e numero su 16.
+- Video: https://www.instagram.com/reel/DhdafA-yVo-/
+
+> [!quote]- Trascrizione
+> Make your Vibe Coded app production ready! 16 prompts. And the last one saves you at 2 a.m. First, make it fast. Add indexes for my slowest queries so the database stops reading every row. Cache the pages that rarely change so they open right away. Compress my images so phones don't wait. Load long lists page by page, not all at once. Now, make it safe. Move my API keys to the server so nobody can copy them from the browser. Check who owns every record so users can't open each other's data. Limit login attempts so bots can't keep guessing. Check every input on the server because the browser can be faked. Now, make it survive real users. Charge once, even if they tap pay twice. Send emails in the background so nobody waits. Put a timeout on every outside API so one slow service can't freeze you. Retry failed calls and wait a bit longer each time. And now, make it let you sleep. Back up the database every night and test the restore. Write tests for signup and payment. Alert me when errors jump. And 16, roll back to the last version with one command. 2 a.m. Broken deploy. One line. Back to bed. All 16 are in the caption. Which one is your app missing? Comment the number and send this to a friend who vibe codes.

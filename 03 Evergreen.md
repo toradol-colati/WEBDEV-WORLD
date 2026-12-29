@@ -160,6 +160,7 @@ Da controllare su ogni progetto prima di andare online. Si riempie man mano che 
 - [[zero-knowledge passwords#Crittografia è una cassaforte, hashing è un frullatore (video @picklerickursion)]]: perché le password si hashano e non si criptano
 - [[other basic concepts#4 controlli di sicurezza minimi prima del lancio (video @jordan_kodes)]]: auth, rate limit, RLS, validazione lato server
 - [[other basic concepts#Security engineering in rap: i concetti da conoscere (video @chrisjereza)]]: salt, rainbow table, RBAC, zero trust, AES, IPS
+- [[AI crap to avoid#16 prompt per rendere un'app vibe-coded pronta per la produzione (video @tokens.per.second)]]: 16 prompt: velocità, sicurezza, pagamenti, backup e rollback
 
 %% Sezione aggiunta da AI: 2026-12-19 %%
 ## Guida generale
