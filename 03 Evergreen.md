@@ -190,3 +190,6 @@ Per quando Claude fa mappe concettuali, grafici o pagine che funzionano ma sono 
 
 %% Sezione aggiunta da AI: 2026-12-27 %%
 - [[05 Albero decisionale webdev]]: scegliere obiettivo, dove, funzioni, grafica ed evergreen per qualunque prodotto
+
+%% Sezione aggiunta da AI: video del 2026-12-30 %%
+- [[speed-up the website#Il prompt unico "il mio sito vibe-coded è lento" (video @ud.builds)]]: prompt unico: WebP, lazy load, font, CDN, PageSpeed

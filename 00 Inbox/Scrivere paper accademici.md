@@ -95,3 +95,38 @@ Nell'esempio di abstract sopra la parte **Key Findings** era stata tagliata con 
 1. Slide 1, parte evidenziata come Key Findings: "The analysis revealed that the teachers shared several key characteristics. First, they enjoyed a high degree of autonomy related to the choice of subject content and teaching approaches. Second, they perceived themselves as highly competent in the subject and expressed a passion for it. Third, they cherished being with students and managed to establish good relationships with them."
    - Keywords del paper: basic psychological needs, language teacher, motivation, retired teachers, self-determination theory.
 - Post: https://www.instagram.com/p/Df3u8VhxcD3/
+
+%% Sezione aggiunta da AI: video del 2026-12-30 %%
+### 5 paper da leggere prima della literature review (post @beyondmyphd)
+Per dottorandi in economia, management e scienze sociali: cinque paper che spiegano *come* si fa una literature review. Completa la "Struttura di una literature review" qui sopra.
+1. **Siddaway, Wood & Hedges (2019)**, *How to Do a Systematic Review: A Best Practice Guide for Conducting and Reporting Narrative Reviews, Meta-Analyses, and Meta-Syntheses*, Annual Review of Psychology. Processo chiaro passo per passo (pianificare, cercare, fare screening, scrivere). Prima di iniziare controlla se qualcuno ha già fatto la tua review; cerca in almeno due database; scrivi perché escludi ogni paper che leggi per intero (tra sei mesi non lo ricorderai).
+2. **Krlev, Hannigan & Spicer (2025)**, *What Makes a Good Review Article? Empirical Evidence from Management and Organization Research*, Academy of Management Annals. Su 1.441 review di management trovano 10 tipi diversi: decidi prima a cosa serve la tua. Una review scritta a fine dottorato tende a essere più forte di una scritta all'inizio, quindi niente panico se la prima bozza è debole.
+3. **Elsbach & van Knippenberg (2020)**, *Creating High-Impact Literature Reviews: An Argument for 'Integrative Reviews'*, Journal of Management Studies. Andare oltre il riassunto e costruire un nuovo framework da ciò che è già pubblicato. Argomento nuovo → vai largo e mappa cosa c'è; argomento vecchio e molto studiato → vai stretto e proponi un nuovo modo di guardarlo.
+4. **Alvesson & Sandberg (2020)**, *The Problematizing Review: A Counterpoint to Elsbach and Van Knippenberg's Argument for Integrative Reviews*, Journal of Management Studies. Risposta diretta al paper 3: non serve leggere tutto. Parti da ~10 studi centrali, aggiungine 10-20, poi leggi qualcosa fuori dal tuo campo, e chiediti cosa tutti danno per scontato.
+5. **Post, Sarala, Gatrell & Prescott (2020)**, *Advancing Theory with Review Articles*, Journal of Management Studies. Una lista di idee per ricerche future di solito non basta per una rivista top: il paper dà sette modi per dare un vero contributo teorico con una review.
+- Se hai tempo per uno solo, leggi il primo. Il 3 e il 4 sono in disaccordo: leggili insieme.
+- Post: https://www.instagram.com/p/DhiBl1EgHUL/
+
+> [!quote]- Testo delle slide
+> 1: for phd students in economics, management and social science. 5 papers to read before your literature review
+> 2: 1/5 follow a clear process. a step-by-step guide to planning, searching, screening and writing up a systematic review. how to do a systematic review. siddaway, wood & hedges (2019), annual review of psychology
+> 3: 2/5 know what your review is for. finds 10 different types of review, each with its own purpose, so you can pick the one your field needs. what makes a good review article? krlev, hannigan & spicer (2025), academy of management annals
+> 4: 3/5 bring a field together. shows how to go beyond a summary and build a new framework from what is already published. creating high-impact literature reviews. elsbach & van knippenberg (2020), journal of management studies
+> 5: 4/5 or question what the field believes. a direct reply to paper 3: read broadly but selectively, and challenge what others take for granted. the problematizing review. alvesson & sandberg (2020), journal of management studies
+> 6: 5/5 turn your review into theory. gives seven ways to make a theoretical contribution with a review article. advancing theory with review articles. post, sarala, gatrell & prescott (2020), journal of management studies
+> 7: which paper would you add? save this for your next literature review @beyondmyphd
+>
+> Didascalia: "most of us are told to "do a literature review" and never shown how. these 5 papers helped me understand the task more clearly: 1. siddaway, wood & hedges (2019) before you start, check whether someone has already done your review. then search at least two databases and write down why you exclude each paper you read in full. you won't remember in six months. 2. krlev, hannigan & spicer (2025) they looked at 1,441 management reviews and found 10 different types. so first decide what yours is for. they also say a review written at the end of a phd is likely to be stronger than one written at the start, so don't panic if your first draft feels weak. 3. elsbach & van knippenberg (2020) if your topic is new, go broad and map what's there. if it's an old topic with a lot written on it, go narrow and offer a new way to look at it. 4. alvesson & sandberg (2020) you don't have to read everything. start with about 10 core studies, add 10 to 20 more, then read a few things outside your field. ask what everyone is taking for granted. 5. post, sarala, gatrell & prescott (2020) a list of ideas for future research usually isn't enough for a top journal. they give seven ways to make a real contribution to theory. if you only have time for one, read the first. papers 3 and 4 disagree with each other, so read them together. what's the hardest part of your literature review right now?"
+
+%% Sezione aggiunta da AI: video del 2026-12-30 %%
+### Academic Phrasebank dell'University of Manchester (video @esther.reflects)
+Sito consigliato a studenti di master e dottorato (al creator da un professore del King's College London) come guida per scrivere in inglese accademico: raccolte di frasi pronte divise per funzione.
+- Menu in alto: Introducing work, Referring to sources, Describing methods, Reporting results, Discussing findings, Wri… (tagliato nel video).
+- "General Functions": Being cautious, Being critical, Classifying and listing, Defining terms, Comparing and contrasting, Explaining causality, Giving examples, Signalling transition.
+- Esempio "Being critical": sezioni Introductory phrases, Highlighting inadequacies of previous studies, Identifying a weakness in a single study or paper, Introducing problems and limitations with a theory or argument / with a method or practice, Criticising an author or an author's work. Frasi tipo "Previous studies of X have not dealt with …", "Most studies of X have only been carried out in a small number of areas".
+- Esiste una versione ampliata in PDF o Kindle.
+- Da verificare: l'URL non si legge bene nel video (in fondo alla pagina si intravede "phrasebank.manchester.ac.uk").
+- Video: https://www.instagram.com/reel/DhkMlMihv2P/
+
+> [!quote]- Trascrizione
+> (video senza parlato: testo a schermo) "For Masters and PhD students, my professor from King's College London suggested using this website as a guide" … "Happy writing!"

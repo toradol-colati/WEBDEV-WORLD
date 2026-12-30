@@ -184,3 +184,27 @@ def answer(q):
 
 > [!quote]- Trascrizione
 > Your vibe-coded app isn't slow because of Claude. It's slow because you never asked it to be fast. Paste these five prompts. One, find every N plus one query and fix it so a page makes one database call instead of 100. Two, add indexes to every column you search and sort by. Three, cache the data that rarely changes, like settings and menus. Four, lazy load every image below the fold. And five, the one that makes it feel instant. Optimistic UI. Update the screen before the server even answers and roll back if it fails. Follow and comment fast, and I'll send you all five copy-paste ready.
+
+%% Sezione aggiunta da AI: video del 2026-12-30 %%
+### Il prompt unico "il mio sito vibe-coded è lento" (video @ud.builds)
+Un solo prompt da incollare a Claude, lato frontend (il video è un'animazione con il tempo di caricamento che scende da ~13 s a 2,5 s, obiettivo di Google):
+1. Converti le immagini in **WebP**.
+2. Ridimensionale alla misura in cui sono mostrate (nel video: immagine larga 4000 px).
+3. **Lazy load** di tutto sotto la piega, ma mai dell'immagine grande in alto.
+4. Sostituisci le **GIF con video**.
+5. Dai a ogni immagine **width e height**, così niente "salta" (layout shift).
+6. Usa meno font (nel video: 14 font).
+7. Mostra il testo mentre i font caricano.
+8. Elimina gli script che non usi.
+9. Carica per ultima la chat bubble ("Need help?").
+10. Dividi il JavaScript così ogni pagina riceve solo il suo (nel video: `app.js` da 2,1 MB).
+11. Carica le liste lunghe poche righe alla volta.
+12. Comprimi il codice.
+13. Metti in cache ciò che non cambia mai.
+14. Metti tutto su una **CDN**.
+15. Poi testa su **PageSpeed Insights**: l'elemento più grande sullo schermo deve comparire entro **2,5 secondi** (LCP, "Google's target: 2.5 s or less").
+- Da verificare: i tempi del contatore (13 s → 7,3 s → 3,9 s → 2,5 s) sono un'animazione d'esempio, non una misura reale.
+- Video: https://www.instagram.com/reel/Dhki4cetslJ/
+
+> [!quote]- Trascrizione
+> Hey, Claude, my vibe-coded website takes forever to load. Turn my images into WebP. Shrink them to the size they're shown. Lazy load everything below the fold, but never the big one on top. Swap my GIFs for video. Give every image a width and a height so nothing jumps. Use fewer fonts. Show the text while they load. Delete the scripts I don't use. Load the chat bubble last. Split the JavaScript so each page only gets its own. Load long lists a few rows at a time. Compress the code. Cache whatever never changes. Put it all on a CDN. Then test it on PageSpeed Insights. The biggest thing on screen should show up in two and a half seconds. And make no mistakes.
