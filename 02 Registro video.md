@@ -1005,3 +1005,4 @@ stato: non-verificato
 | 2026-12-30 | [ud.builds: prompt per sito vibe-coded lento](https://www.instagram.com/reel/Dhki4cetslJ/) | [[speed-up the website]] | evergreen, aggiunto a [[03 Evergreen]] |
 | 2026-12-30 | [hassanr4za: 10 virtual internship gratis](https://www.instagram.com/p/Dhi4qk7A52A/) | [[finance]] | slide unica; aggiunto alla nota delle job simulation anche se metà non sono di finanza (lì c'è già tutto il filone Forage); creator preso dalla didascalia |
 | 2026-12-30 | [researchmadeclear.ai: tipi di research gap](https://www.instagram.com/p/DhiSlU5AVYI/) | [[Scrivere paper accademici]] | slide unica; nota esistente in Inbox; creator preso dalla didascalia |
+| 2026-12-31 | [alexandre.valls: reel MTB motivazionale](https://www.instagram.com/reel/DhkHFqbh-cI/) | scartato | solo frase motivazionale su video di mountain bike, niente di utile |
