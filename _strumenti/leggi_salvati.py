@@ -160,6 +160,65 @@ def chiudi_popup(pg):
             return
 
 
+# Sequenza della chat (solo il pannello della conversazione a destra): ["post", codice] per
+# ogni post condiviso, ["testo", "..."] per ogni messaggio scritto. Scarta i testi dentro
+# l'anteprima di un post (didascalie), gli orari e le scritte di sistema.
+JS_SEQUENZA_CHAT = r"""() => {
+  const out = [];
+  const POST = /\/(?:reel|reels|p|tv)\/([\w-]+)/;
+  const carte = [];
+  for (const a of document.querySelectorAll('a[href]')) {
+    const m = a.href.match(POST);
+    if (!m) continue;
+    let c = a;
+    for (let i = 0; i < 3 && c.parentElement; i++) c = c.parentElement;
+    const r = c.getBoundingClientRect();
+    if (r.height < 800) carte.push(r);
+  }
+  const dentroCarta = r => carte.some(c => r.left >= c.left - 2 && r.right <= c.right + 2 &&
+                                           r.top >= c.top - 2 && r.bottom <= c.bottom + 2);
+  const SISTEMA = /^((lun|mar|mer|gio|ven|sab|dom|mon|tue|wed|thu|fri|sat|sun)\w* )?\d{1,2}[:.]\d{2}$|^(oggi|ieri|today|yesterday)\b|^(hai inviato|you sent|visualizzato|seen|inviato|sent|ha messo mi piace|liked)/i;
+  for (const e of document.querySelectorAll('a[href], div[dir="auto"], span[dir="auto"]')) {
+    const r = e.getBoundingClientRect();
+    if (r.height === 0 || r.left < 470 || r.top < 80) continue;
+    if (e.closest('[contenteditable], [role="textbox"], header, [role="dialog"]')) continue;
+    if (e.tagName === 'A') {
+      const m = e.href.match(POST);
+      if (m) out.push(['post', m[1]]);
+      continue;
+    }
+    if (e.closest('a') || e.querySelector('div[dir="auto"], span[dir="auto"]')) continue;
+    if (dentroCarta(r)) continue;
+    const t = (e.innerText || '').trim();
+    if (t.length < 2 || SISTEMA.test(t)) continue;
+    out.push(['testo', t]);
+  }
+  return out;
+}"""
+
+MESSAGGI_IG = Path(__file__).resolve().parent.parent / "_trascrizioni" / ".messaggi-ig.json"
+
+
+def salva_messaggi(nuovi):
+    """Unisce i messaggi trovati a quelli dei giri precedenti (non toglie mai niente)."""
+    import json
+    try:
+        tutti = json.loads(MESSAGGI_IG.read_text(encoding="utf-8")) if MESSAGGI_IG.exists() else {}
+    except Exception:
+        tutti = {}
+    for codice, testi in nuovi.items():
+        lista = tutti.setdefault(codice, [])
+        for t in testi:
+            if t not in lista:
+                lista.append(t)
+    MESSAGGI_IG.write_text(json.dumps(tutti, ensure_ascii=False, indent=1), encoding="utf-8")
+    try:
+        with (DEBUG / "conteggi.txt").open("a") as f:
+            f.write(f"{time.strftime('%Y-%m-%d %H:%M')}  {len(nuovi):4d} post con un tuo messaggio\n")
+    except Exception:
+        pass
+
+
 def instagram_chat(ctx, url):
     """Raccoglie i reel/post condivisi nella chat, risalendo fino all'inizio della conversazione."""
     post = {}
@@ -182,19 +241,36 @@ def instagram_chat(ctx, url):
     chiudi_popup(pg)
     foto(pg, "instagram-inizio")
 
+    messaggi = {}   # codice del post -> testi che Bubi ha scritto subito dopo averlo mandato
+
+    def leggi_messaggi():
+        """Legge la chat visibile in ordine: post condivisi e messaggi di testo. Il testo che
+        segue un post (prima del post successivo) è l'indicazione di Bubi per quel post."""
+        try:
+            seq = pg.evaluate(JS_SEQUENZA_CHAT)
+        except Exception:
+            return
+        attuale = None
+        for tipo, valore in seq:
+            if tipo == "post":
+                attuale = valore
+            elif attuale:
+                messaggi.setdefault(attuale, [])
+                if valore not in messaggi[attuale]:
+                    messaggi[attuale].append(valore)
+
     class Conta:  # scorri() guarda len(): conto sia rete che pagina
         def __len__(self):
+            chiudi_popup(pg)   # se ne spunta uno mentre scorro
             for h in pg.eval_on_selector_all("a[href]", "els => els.map(e => e.href)"):
                 raccogli_dal_testo(h)
+            leggi_messaggi()
             return len(post)
 
-    class ContaSenzaPopup(Conta):
-        def __len__(self):
-            chiudi_popup(pg)   # se ne spunta uno mentre scorro
-            return super().__len__()
-
     pg.mouse.move(800, 450)
-    scorri(pg, ContaSenzaPopup(), su=True, giri_fermi=6)
+    leggi_messaggi()
+    scorri(pg, Conta(), su=True, giri_fermi=6)
+    salva_messaggi(messaggi)
     foto(pg, "instagram-fine")
     pg.close()
     return list(post.values())

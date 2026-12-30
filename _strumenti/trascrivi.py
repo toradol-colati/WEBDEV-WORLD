@@ -315,6 +315,30 @@ def prepara_ripasso():
     print("RIPASSO preparato")
 
 
+MESSAGGI_IG = OUT / ".messaggi-ig.json"   # scritto da leggi_salvati.py: post -> tuoi messaggi
+
+
+def applica_messaggi():
+    """Se, mandando un post nella chat Instagram, Bubi ci ha scritto un messaggio (es. "per UGT,
+    guarda la palette"), lo mette in messaggio.txt nella cartella del post: Claude lo usa come
+    indicazione su dove metterlo e cosa guardare. Vale anche per i post già sistemati."""
+    if not MESSAGGI_IG.exists():
+        return
+    try:
+        messaggi = json.loads(MESSAGGI_IG.read_text(encoding="utf-8"))
+    except Exception:
+        return
+    n = 0
+    for codice, testi in messaggi.items():
+        cartella = OUT / f"Instagram-{codice}"
+        f = cartella / "messaggio.txt"
+        if testi and cartella.is_dir() and (cartella / "info.json").exists() and not f.exists():
+            f.write_text("\n".join(testi) + "\n", encoding="utf-8")
+            n += 1
+    if n:
+        print(f"MESSAGGI: {n} post con un tuo messaggio da usare come indicazione")
+
+
 def main():
     if "--importa-instagram" in sys.argv:
         i = sys.argv.index("--importa-instagram")
@@ -335,6 +359,7 @@ def main():
             nuovi += processa(url, cat, fatti)
         except Exception as e:  # un video rotto non ferma gli altri
             print(f"! errore su {url}: {e}")
+    applica_messaggi()
     print(f"NUOVI={nuovi}")
 
 

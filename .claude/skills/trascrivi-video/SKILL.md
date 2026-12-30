@@ -15,6 +15,8 @@ Leggi `01 Home.md` e tutti i `MOC *.md`: così sai quali aree e quali note esist
 ## 3. Per ogni video da fare
 Sono le cartelle `_trascrizioni/*/` che hanno `info.json` ma NON hanno ancora il file `fatto.txt`. Al massimo 25 per giro, dai più vecchi.
 
+**Messaggio di Bubi.** Se nella cartella c'è `messaggio.txt`, è quello che Bubi ha scritto nella chat Instagram subito dopo aver mandato il post (es. "per UGT, guarda la palette"). È un'indicazione sua e vale più della tua idea: ti dice dove mettere il contenuto (un progetto, un'area, una nota) e cosa guardare con attenzione. Seguila. Riporta la sua frase nella nota, sotto il titoletto, come `> [!note] Nota di Bubi` con il testo esatto. Se cita un progetto (UGT, barbiere, stage...) e c'è una nota o un'area del progetto, mettici almeno un link. Se il testo non c'entra col post (sembra una didascalia del creator o un messaggio di chat qualunque), ignoralo e scrivilo nel registro. Quando hai finito, oltre a `fatto.txt` crea anche `messaggio-fatto.txt`.
+
 1. Leggi `info.json` (titolo, descrizione, autore, link, `categoria`), `trascrizione.txt` e **tutti** i `frame*.jpg`. Molti video hanno il contenuto scritto a schermo: usa anche quello. Se `info.json` ha `"tipo": "foto"` è un post a immagini/carosello (Instagram, o slideshow TikTok): il contenuto sta in `slide*` (png, jpg o webp) e in `didascalia.txt`. **Leggi sempre tutte le slide, una per una, anche se dalla prima sembra da scartare**: nei caroselli la roba utile sta spesso dalla seconda in poi. Nella nota riporta il contenuto di ogni slide (anche in sintesi), così niente si perde. Nella nota metti la `fonte` giusta e al posto della trascrizione un callout con il testo delle slide.
 2. Estrai le cose utili: strumenti, repo, comandi, prompt, link, consigli, con i nomi esatti. Se il video non ha niente di utile (meme, pubblicità), non scrivere nulla nel vault: crea `fatto.txt` con scritto `scartato: <motivo>`, mettilo nel registro e passa al prossimo.
 3. **Scegli il posto, in quest'ordine:**
@@ -55,6 +57,9 @@ stato: non-verificato
 6. Scrivi in italiano; lascia in inglese nomi di strumenti e termini tecnici. Non inventare niente che non sia nel video.
 7. Aggiungi una riga in fondo a `02 Registro video.md` (crealo se non c'è, con la tabella `| Data | Video | Dove è finito | Note |`): data di oggi, link al video, `[[nota]]` dove l'hai messo (o "scartato"), e una nota breve se la scelta era incerta.
 8. Solo alla fine crea il file nuovo `_trascrizioni/<cartella>/fatto.txt` con dentro il percorso della nota (o delle note) dove l'hai messo. Non modificare `info.json`: il guardiano blocca le modifiche che tolgono testo.
+
+## 4. Messaggi aggiunti a post già sistemati
+Cartelle con `fatto.txt` e `messaggio.txt` ma senza `messaggio-fatto.txt`: Bubi ha scritto un messaggio su un post già nel vault. Apri la nota indicata in `fatto.txt` (se era scartato, rivaluta il post seguendo il messaggio, con i punti 3.1-3.5). Aggiungi in fondo, sotto `%% Sezione aggiunta da AI: nota di Bubi del <data> %%`, il callout `> [!note] Nota di Bubi` con il testo esatto e quello che il messaggio chiede (es. i dettagli della palette), più i link verso il progetto o l'area che cita. Riga nel registro con `messaggio:` nelle Note, poi crea `messaggio-fatto.txt`.
 
 ## Regole
 - Mai cancellare o riscrivere testo esistente nel vault: si aggiunge solo, in fondo, sotto un segnaposto AI. Mai cancellare file, video o cartelle in `_trascrizioni/`.

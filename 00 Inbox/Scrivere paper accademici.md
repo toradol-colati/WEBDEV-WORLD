@@ -130,3 +130,26 @@ Sito consigliato a studenti di master e dottorato (al creator da un professore d
 
 > [!quote]- Trascrizione
 > (video senza parlato: testo a schermo) "For Masters and PhD students, my professor from King's College London suggested using this website as a guide" … "Happy writing!"
+
+%% Sezione aggiunta da AI: video del 2026-12-30 %%
+### 10 tipi di research gap (post @researchmadeclear.ai)
+Utile per la parte "Research gap" dell'abstract e per la conclusione della literature review: i tipi di lacuna che si possono dichiarare, con un esempio ciascuno.
+| Gap | Cosa manca | Esempio |
+|---|---|---|
+| Evidence | dati empirici | pochi dati sui benefici a lungo termine della telemedicina per la salute mentale degli anziani |
+| Knowledge | comprensione teorica | nessun framework spiega perché le app migliorano i risultati nel diabete |
+| Practical-knowledge | legame teoria-pratica | la VR funziona sul dolore ma negli ospedali si usa poco |
+| Population | gruppi trascurati | ricerca sull'ipertensione solo urbana, popolazioni rurali ignorate |
+| Methodological | metodi migliori | self-report invece di wearable per i dati sulla dieta |
+| Theoretical | una teoria unificata | nessun modello completo sull'efficacia degli interventi sul dolore cronico |
+| Geographical | ricerca limitata a certe regioni | studi sui vaccini COVID-19 quasi solo in paesi ad alto reddito |
+| Empirical | interazioni tra variabili inesplorate | pochi studi su stress e tempi di guarigione dal cancro |
+| Conceptual | concetto poco sviluppato | "personalized treatments" in precision medicine senza un framework definito |
+| Temporal | follow-up nel tempo | studi di telehealth durante il COVID-19 senza follow-up longitudinale |
+- Da verificare: le categorie si sovrappongono (knowledge/theoretical/conceptual) e la tassonomia non cita una fonte.
+- Post: https://www.instagram.com/p/DhiSlU5AVYI/
+
+> [!quote]- Testo delle slide
+> 1: TYPES OF RESEARCH GAP (Research Made Clear, Dr Priya Singh, PhD). Research gap / Definition / Example: Evidence gap: Lack of empirical data. Limited data on long-term mental health benefits of telemedicine for elderly patients. Knowledge gap: Lack of theoretical understanding. No solid framework explaining why mobile apps improve diabetic health outcomes. Practical-knowledge gap: Theory-practice disconnect. VR therapy is effective for pain management but rarely implemented in hospitals. Population gap: Certain groups overlooked. Hypertension research focused on urban, neglects rural populations. Methodological gap: Need for improved methods. Relying on self-reports instead of wearables for dietary data in chronic disease patients. Theoretical gap: Lack of unified theory. No comprehensive model explaining chronic pain intervention effectiveness. Geographical gap: Regionally limited research. COVID-19 vaccine studies focused on high-income countries, limited studies in low-income regions. Empirical gap: Unexplored variable interactions. Lack of empirical studies linking stress levels to cancer recovery rates. Conceptual gap: Underdeveloped concept or idea. Undefined framework for "personalized treatments" in precision medicine. Temporal gap: Lack of time-based follow-up research. Initial telehealth studies during COVID-19 need longitudinal follow-up. Repost to your network · Follow Dr. Priya Singh for more research insights
+>
+> Didascalia: "Types of Research Gaps (PhD students, PhD scholars, Researchers, Grad school, Academics) #PhDLife #academiclife #researchmadeclear"

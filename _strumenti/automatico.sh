@@ -23,7 +23,10 @@ done
 
 [ -z "$SOLO_NOTE" ] && PYTHONUNBUFFERED=1 uv run --quiet _strumenti/trascrivi.py >> "$LOG" 2>&1
 
-da_fare() { local n=0; for d in _trascrizioni/*/; do [ -f "$d/info.json" ] && [ ! -f "$d/fatto.txt" ] && n=$((n+1)); done; echo $n; }
+da_fare() { local n=0; for d in _trascrizioni/*/; do
+  [ -f "$d/info.json" ] && [ ! -f "$d/fatto.txt" ] && n=$((n+1))
+  [ -f "$d/fatto.txt" ] && [ -f "$d/messaggio.txt" ] && [ ! -f "$d/messaggio-fatto.txt" ] && n=$((n+1))
+done; echo $n; }
 ripasso_da_fare() { local n=0; for d in _trascrizioni/*/ripasso/; do [ -f "$d/pronto.txt" ] && [ ! -f "$d/fatto.txt" ] && n=$((n+1)); done; echo $n; }
 
 # Token di lunga durata (claude setup-token): evita che il login di Claude scada.

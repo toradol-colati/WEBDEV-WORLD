@@ -464,3 +464,27 @@ Tutte già nella lista sopra; qui la classifica e a cosa serve ciascuna secondo 
 
 > [!quote]- Trascrizione
 > Ranking the top 10 most respected financial certifications 10. FMVA If you want to become a financial analyst, this certification is in high demand for valuation and investment banking roles. 9. CFA ESG Perfect for professionals looking to build a career in sustainable and ESG investing, one of the fastest growing areas in finance. 8. CVA Ideal for business valuation, mergers and acquisitions, and corporate finance consulting. 7. CFP Best for aspiring financial planners and wealth managers who help individuals achieve their financial goals. 6. USCMA A top choice for management accounting, FP&A, cost management, and corporate finance leadership. 5. CAIA Designed for careers in private equity, hedge funds, venture capital, and alternative investments. 4. FRM One of the most respected certifications for risk management roles in banks, fintech, and financial institutions. 3. ACCA A globally recognized qualification for careers in accounting, auditing, taxation, and finance across the world. 2. CPA The gold standard for accounting, auditing, and taxation professionals, especially with multinational companies and big four firms. And number 1. CFA Widely considered the most prestigious finance certification for investment banking, equity research, asset management, portfolio management, and passing rate dropped to 39% this year. Which finance certification are you aiming for? Let me know in the comments.
+
+%% Sezione aggiunta da AI: video del 2026-12-30 %%
+### 10 "virtual internship" gratis di aziende non solo finanziarie (post @hassanr4za)
+Job simulation online: niente candidatura, certificato per ognuna. Tabella a schermo:
+| Azienda | Area | Cosa fai | Durata |
+|---|---|---|---|
+| Deloitte | Data Analytics | costruisci una dashboard | 1-2 ore |
+| Tata | AI & Data | prevedi il rischio di credito | 3-4 ore |
+| Mastercard | Cybersecurity | contrasti truffe di phishing | 1-2 ore |
+| PwC | Consulting | pianifichi la vendita di un'azienda | 4-5 ore |
+| Walmart | Software Engineering | risolvi task di programmazione | 3-4 ore |
+| British Airways | Data Science | trovi nuovi clienti | 3-4 ore |
+| Bank of America | Investment Banking | valuti un'acquisizione | 4-5 ore |
+| Siemens Mobility | Project Management | pianifichi un progetto ferroviario | 1-2 ore |
+| Red Bull | Sales | grafici dei dati di vendita | 1-2 ore |
+| Pfizer | Pharma & Marketing | lanci un farmaco | 4-5 ore |
+- Nuove rispetto alle liste sopra: Tata AI & Data, Mastercard Cybersecurity, Walmart Software Engineering, British Airways Data Science, Siemens Mobility, Red Bull Sales, Pfizer. Deloitte e Bank of America ci sono già (con durate diverse).
+- Da verificare: la piattaforma non è nominata (probabilmente Forage, come le altre); link solo su commento "INTERN"; durate da confrontare con le pagine ufficiali.
+- Post: https://www.instagram.com/p/Dhi4qk7A52A/
+
+> [!quote]- Testo delle slide
+> 1: 10 Free Virtual Internships. Online job simulations · No application · Certificate for each. Company / What you do / Time: Deloitte (Data Analytics) Build a dashboard 1–2 hours; Tata (AI & Data) Predict credit risk 3–4 hours; Mastercard (Cybersecurity) Fight phishing scams 1–2 hours; PwC (Consulting) Plan a business sale 4–5 hours; Walmart (Software Engineering) Solve coding tasks 3–4 hours; British Airways (Data Science) Find new customers 3–4 hours; Bank of America (Investment Banking) Value a takeover 4–5 hours; Siemens Mobility (Project Management) Plan a rail project 1–2 hours; Red Bull (Sales) Chart sales data 1–2 hours; Pfizer (Pharma & Marketing) Launch a medicine 4–5 hours. Comment "INTERN" to get all the links
+>
+> Didascalia: "Comment "INTERN" and I'll send you all the links. Save this and send it to a friend who is looking for a internship🧑🏻‍💼"
